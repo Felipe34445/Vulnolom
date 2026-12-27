@@ -1,5 +1,8 @@
 {
   "values": [
-    "vulnolom:selva_de_belamavia"
+    "#minecraft:is_jungle",
+    "#minecraft:is_savanna",
+    "minecraft:plains",
+    "minecraft:sunflower_plains"
   ]
 }

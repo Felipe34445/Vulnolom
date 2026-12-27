@@ -111,8 +111,9 @@ public class AguaVivaCandeia extends FlyingMob {
 
     public static boolean podeNascer(EntityType<AguaVivaCandeia> type, ServerLevelAccessor level,
             MobSpawnType spawnType, BlockPos pos, RandomSource random) {
-        return level.getLevel().isNight() && random.nextInt(4) == 0 && level.getBlockState(pos).isAir()
-                && level.getFluidState(pos.below()).is(FluidTags.WATER);
+        return level.getLevel().isNight() && level.getBlockState(pos).isAir()
+                && level.getFluidState(pos.below()).is(FluidTags.WATER)
+                && Raridade.permite(AguaVivaCandeia.class, level, spawnType, pos, random, 4, 64);
     }
 
     @Override

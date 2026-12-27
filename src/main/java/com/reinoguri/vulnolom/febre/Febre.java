@@ -6,7 +6,6 @@ import com.reinoguri.vulnolom.registry.ModAttachments;
 import com.reinoguri.vulnolom.registry.ModEffects;
 import com.reinoguri.vulnolom.registry.ModGameRules;
 import com.reinoguri.vulnolom.registry.ModSounds;
-import com.reinoguri.vulnolom.travel.Dimensoes;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
@@ -46,7 +45,7 @@ public final class Febre {
         if (!e.getType().is(SANGUE_QUENTE)) {
             return false;
         }
-        return e.level().dimension() == Dimensoes.VULNOLOM || VulnolomConfig.ANIMAIS_FORA.get();
+        return VulnolomConfig.ANIMAIS.get();
     }
 
     public static int fase(LivingEntity e) {

@@ -4,7 +4,6 @@ import com.reinoguri.vulnolom.Vulnolom;
 import com.reinoguri.vulnolom.entity.AguaVivaCandeia;
 import com.reinoguri.vulnolom.entity.AncoraLancada;
 import com.reinoguri.vulnolom.entity.BalaDeCanhao;
-import com.reinoguri.vulnolom.entity.BoteVoador;
 import com.reinoguri.vulnolom.entity.Cadaver;
 import com.reinoguri.vulnolom.entity.CaranguejoInquilino;
 import com.reinoguri.vulnolom.entity.CupimArquivista;
@@ -60,11 +59,6 @@ public final class ModEntities {
                     .<AncoraLancada>of(AncoraLancada::new, MobCategory.MISC)
                     .sized(0.6F, 0.6F).clientTrackingRange(8).updateInterval(1));
 
-    public static final DeferredHolder<EntityType<?>, EntityType<BoteVoador>> BOTE =
-            registrar("bote_voador", EntityType.Builder
-                    .<BoteVoador>of(BoteVoador::new, MobCategory.MISC)
-                    .sized(1.8F, 0.8F).clientTrackingRange(10).updateInterval(1));
-
     public static final DeferredHolder<EntityType<?>, EntityType<Cadaver>> CADAVER =
             registrar("cadaver", EntityType.Builder
                     .<Cadaver>of(Cadaver::new, MobCategory.MISC)
@@ -81,7 +75,6 @@ public final class ModEntities {
         event.put(CUPIM.get(), CupimArquivista.atributos().build());
         event.put(CANDEIA.get(), AguaVivaCandeia.atributos().build());
         event.put(NAU.get(), NauErrante.atributos().build());
-        event.put(BOTE.get(), BoteVoador.atributos().build());
     }
 
     public static void registerSpawnPlacements(RegisterSpawnPlacementsEvent event) {

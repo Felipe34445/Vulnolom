@@ -165,7 +165,8 @@ public class PolvoGatuno extends Monster {
 
     public static boolean podeNascer(EntityType<PolvoGatuno> type, ServerLevelAccessor level,
             MobSpawnType spawnType, BlockPos pos, RandomSource random) {
-        if (level.getDifficulty() == Difficulty.PEACEFUL || random.nextInt(4) != 0) {
+        if (level.getDifficulty() == Difficulty.PEACEFUL
+                || !Raridade.permite(PolvoGatuno.class, level, spawnType, pos, random, 10, 96)) {
             return false;
         }
         boolean agua = level.getFluidState(pos).is(FluidTags.WATER) && pos.getY() > level.getSeaLevel() - 8;

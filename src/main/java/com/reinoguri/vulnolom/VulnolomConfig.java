@@ -15,7 +15,7 @@ public final class VulnolomConfig {
     public static final ModConfigSpec.DoubleValue CHANCE_RECIPIENTE;
     public static final ModConfigSpec.BooleanValue MORTE;
     public static final ModConfigSpec.BooleanValue CURA;
-    public static final ModConfigSpec.BooleanValue ANIMAIS_FORA;
+    public static final ModConfigSpec.BooleanValue ANIMAIS;
     public static final ModConfigSpec.BooleanValue CADAVERES;
     public static final ModConfigSpec.IntValue DIAS_DECOMPOSICAO;
     public static final ModConfigSpec.IntValue VIDA_CHEFE;
@@ -42,8 +42,8 @@ public final class VulnolomConfig {
                 .define("febrePodeMatar", true);
         CURA = b.comment("Se falso, o Elixir das Quatro Filhas nao cura.")
                 .define("curaHabilitada", true);
-        ANIMAIS_FORA = b.comment("Se verdadeiro, animais de sangue quente tambem adoecem FORA de Vulnolom. Cuidado com fazendas.")
-                .define("animaisAdoecemForaDeVulnolom", false);
+        ANIMAIS = b.comment("Se verdadeiro, animais de sangue quente tambem pegam a febre. Cuidado com fazendas.")
+                .define("animaisAdoecem", false);
         CADAVERES = b.comment("Jogadores mortos pela febre deixam um cadaver que se decompoe.")
                 .define("cadaveres", true);
         DIAS_DECOMPOSICAO = b.comment("Dias do jogo ate o cadaver desaparecer.")

@@ -667,7 +667,6 @@ public class NauErrante extends Monster {
     protected void dropCustomDeathLoot(ServerLevel level, DamageSource source, boolean recentlyHit) {
         super.dropCustomDeathLoot(level, source, recentlyHit);
         recompensa(new ItemStack(ModItems.ANCORA.get()));
-        recompensa(new ItemStack(ModItems.GARRAFA_NAVIO.get()));
         recompensa(new ItemStack(ModItems.PEROLA.get(), 12 + random.nextInt(9)));
         recompensa(new ItemStack(ModItems.CARAPACA.get(), 8 + random.nextInt(5)));
         recompensa(new ItemStack(Items.GOLD_INGOT, 16 + random.nextInt(17)));

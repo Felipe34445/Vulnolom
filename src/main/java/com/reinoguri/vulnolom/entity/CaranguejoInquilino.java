@@ -196,7 +196,7 @@ public class CaranguejoInquilino extends Monster {
             MobSpawnType spawnType, BlockPos pos, RandomSource random) {
         return level.getDifficulty() != Difficulty.PEACEFUL
                 && Mob.checkMobSpawnRules(type, level, spawnType, pos, random)
-                && random.nextInt(2) == 0;
+                && Raridade.permite(CaranguejoInquilino.class, level, spawnType, pos, random, 8, 80);
     }
 
     /** Sem isto, um Monster so nasce no escuro. */

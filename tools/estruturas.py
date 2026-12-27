@@ -678,7 +678,7 @@ def pool(nome, elementos):
 
 
 def estrutura(nome, biomas, inicio, tamanho, espaco, separacao, sal, adaptacao="beard_thin", altura=0,
-              projetar=True):
+              projetar=True, longe_das_vilas=0):
     obj = {"type": "minecraft:jigsaw", "biomes": f"#{NS}:has_structure/{nome}", "step": "surface_structures",
            "spawn_overrides": {}, "terrain_adaptation": adaptacao, "start_pool": f"{NS}:{inicio}",
            "size": tamanho, "start_height": {"absolute": altura}, "max_distance_from_center": 80,
@@ -686,10 +686,13 @@ def estrutura(nome, biomas, inicio, tamanho, espaco, separacao, sal, adaptacao="
     if projetar:
         obj["project_start_to_heightmap"] = "WORLD_SURFACE_WG"
     salvar_json(f"worldgen/structure/{nome}.json", obj)
+    lugar = {"type": "minecraft:random_spread", "spacing": espaco, "separation": separacao, "salt": sal}
+    if longe_das_vilas:
+        lugar["exclusion_zone"] = {"other_set": "minecraft:villages", "chunk_count": longe_das_vilas}
     salvar_json(f"worldgen/structure_set/{nome}.json", {
-        "structures": [{"structure": f"{NS}:{nome}", "weight": 1}],
-        "placement": {"type": "minecraft:random_spread", "spacing": espaco, "separation": separacao, "salt": sal}})
-    salvar_json(f"tags/worldgen/biome/has_structure/{nome}.json", {"values": [f"{NS}:{b}" for b in biomas]})
+        "structures": [{"structure": f"{NS}:{nome}", "weight": 1}], "placement": lugar})
+    salvar_json(f"tags/worldgen/biome/has_structure/{nome}.json",
+                {"values": [b if b.startswith("#") else f"minecraft:{b}" for b in biomas]})
 
 
 def gerar():
@@ -725,12 +728,16 @@ def gerar():
                                     ("bravovento/quiosque", 3), ("bravovento/deque", 2)])
     pool("porto_da_nau/inicio", [("porto_da_nau/arena", 1)])
 
-    estrutura("aldeia_belamaviana", ["selva_de_belamavia"], "belamavia/praca", 3, 22, 8, 481516231)
-    estrutura("biblioteca_de_registros", ["selva_de_belamavia", "montes_de_belamavia"], "biblioteca/inicio", 1,
-              26, 10, 731942853)
-    estrutura("porto_de_bravovento", ["campos_de_bravovento", "praia_de_bravovento"], "bravovento/largo", 3,
-              20, 8, 294837165)
-    estrutura("porto_da_nau", ["mar_quebrado"], "porto_da_nau/inicio", 1, 28, 12, 918273645,
+    # Biomas comuns e espacamento curto: ruinas faceis de achar.
+    estrutura("aldeia_belamaviana", ["#minecraft:is_jungle", "#minecraft:is_savanna", "plains", "sunflower_plains"],
+              "belamavia/praca", 3, 20, 8, 481516231, longe_das_vilas=5)
+    estrutura("biblioteca_de_registros", ["#minecraft:is_forest", "#minecraft:is_jungle", "plains",
+                                          "sunflower_plains", "meadow"],
+              "biblioteca/inicio", 1, 22, 9, 731942853, longe_das_vilas=4)
+    estrutura("porto_de_bravovento", ["#minecraft:is_beach", "stony_shore", "swamp", "mangrove_swamp", "plains",
+                                      "sunflower_plains"],
+              "bravovento/largo", 3, 21, 8, 294837165, longe_das_vilas=5)
+    estrutura("porto_da_nau", ["#minecraft:is_ocean"], "porto_da_nau/inicio", 1, 24, 10, 918273645,
               adaptacao="none", altura=55, projetar=False)
     salvar_json("tags/worldgen/structure/nos_mapas_do_porto.json", {"values": [f"{NS}:porto_da_nau"]})
     print("estruturas geradas")

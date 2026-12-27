@@ -1,10 +1,8 @@
 package com.reinoguri.vulnolom.febre;
 
 import com.mojang.brigadier.arguments.IntegerArgumentType;
-import com.mojang.brigadier.exceptions.CommandSyntaxException;
 import com.reinoguri.vulnolom.Vulnolom;
 import com.reinoguri.vulnolom.registry.ModAttachments;
-import com.reinoguri.vulnolom.travel.Viagem;
 import java.util.Collection;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
@@ -40,11 +38,6 @@ public final class FebreComandos {
                                 .then(Commands.argument("segundos", IntegerArgumentType.integer(1, 1000000))
                                         .executes(c -> curar(c.getSource(), EntityArgument.getPlayers(c, "alvos"),
                                                 IntegerArgumentType.getInteger(c, "segundos") * 20))))));
-
-        event.getDispatcher().register(Commands.literal("vulnolom")
-                .requires(s -> s.hasPermission(2))
-                .then(Commands.literal("ir").executes(c -> viajar(c.getSource(), true)))
-                .then(Commands.literal("voltar").executes(c -> viajar(c.getSource(), false))));
     }
 
     private static int status(CommandSourceStack origem, ServerPlayer alvo) {
@@ -68,11 +61,6 @@ public final class FebreComandos {
         }
         origem.sendSuccess(() -> Component.translatable("vulnolom.comando.curados", alvos.size()), true);
         return alvos.size();
-    }
-
-    private static int viajar(CommandSourceStack origem, boolean ida) throws CommandSyntaxException {
-        ServerPlayer jogador = origem.getPlayerOrException();
-        return Viagem.viajar(jogador, ida) ? 1 : 0;
     }
 
     private FebreComandos() {

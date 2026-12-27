@@ -162,12 +162,10 @@ ITENS = {
     "perneiras_carapaca": ("Perneiras de Carapaça", "Carapace Leggings"),
     "botas_carapaca": ("Botas de Carapaça", "Carapace Boots"),
     "termometro": ("Termômetro", "Thermometer"),
-    "carta_nautica": ("Carta Náutica de Vŭlnolom", "Sea Chart of Vŭlnolom"),
     "fragmento_registro": ("Fragmento de Registro", "Record Fragment"),
     "apito_contramestre": ("Apito do Contramestre", "Boatswain's Whistle"),
     "facao_mandibula": ("Facão de Mandíbula", "Mandible Machete"),
     "ancora_nau_errante": ("Âncora da Nau Errante", "Anchor of the Wandering Ship"),
-    "garrafa_navio": ("Navio na Garrafa", "Ship in a Bottle"),
     "ovo_caranguejo_inquilino": ("Ovo Gerador de Caranguejo-Inquilino", "Tenant Crab Spawn Egg"),
     "ovo_polvo_gatuno": ("Ovo Gerador de Polvo Gatuno", "Pilfering Octopus Spawn Egg"),
     "ovo_cupim_arquivista": ("Ovo Gerador de Cupim Arquivista", "Archivist Termite Spawn Egg"),
@@ -197,7 +195,6 @@ ENTIDADES = {
     "nau_errante": ("A Nau Errante", "The Wandering Ship"),
     "bala_canhao": ("Bala de Canhão", "Cannonball"),
     "ancora_lancada": ("Âncora Lançada", "Thrown Anchor"),
-    "bote_voador": ("Bote Voador", "Flying Skiff"),
     "cadaver": ("Corpo", "Body"),
 }
 DICAS = {
@@ -205,12 +202,9 @@ DICAS = {
                          "Held in the off hand, they prevent contact infection."),
     "apito_contramestre": ("Sopre junto ao sino do Porto da Nau.", "Blow it at the bell of the Ship's Harbor."),
     "termometro": ("Use em você ou em alguém para medir a febre.", "Use on yourself or others to check for fever."),
-    "carta_nautica": ("Use dentro de um barco, no oceano, para viajar.", "Use from a boat on the ocean to travel."),
     "cha_erva_alva": ("Adia a febre por 5 minutos. Não cura.", "Holds the fever back for 5 minutes. No cure."),
     "elixir_quatro_filhas": ("Cura a Febre Pálida e imuniza por 20 minutos.",
                              "Cures the Pale Fever and grants 20 minutes of immunity."),
-    "garrafa_navio": ("Destampe para embarcar em um bote voador. A bordo, use para atirar.",
-                      "Uncork to board a flying skiff. Use again aboard to fire."),
     "ancora_nau_errante": ("Clique direito: lança a âncora.", "Right-click: throw the anchor."),
 }
 TEXTOS = {
@@ -243,12 +237,6 @@ TEXTOS = {
     "vulnolom.termometro.leve": ("Um pouco morno... talvez seja o sol.", "Slightly warm... maybe the sun."),
     "vulnolom.termometro.fase2": ("Febre. Enfraquecimento.", "Fever. Weakening."),
     "vulnolom.termometro.fase3": ("Febre muito alta. Declínio.", "Very high fever. Decline."),
-    "vulnolom.viagem.impossivel": ("O mar não leva a lugar nenhum agora.", "The sea leads nowhere right now."),
-    "vulnolom.viagem.chegada": ("Vŭlnolom. As casas estão de pé, mas ninguém acena.",
-                                "Vŭlnolom. The houses still stand, but no one waves."),
-    "vulnolom.viagem.volta": ("Você deixa o Quebra-mar para trás.", "You leave the Breakwater behind."),
-    "vulnolom.viagem.sem_barco": ("Você precisa estar em um barco.", "You need to be in a boat."),
-    "vulnolom.viagem.sem_oceano": ("Só o mar aberto leva a Vŭlnolom.", "Only the open ocean leads to Vŭlnolom."),
     "vulnolom.procedencia_desconhecida": ("Procedência desconhecida. Lave antes.",
                                           "Unknown origin. Wash it first."),
     "vulnolom.cadaver.vazio": ("Não há nada aqui.", "There is nothing here."),
@@ -308,7 +296,6 @@ SONS = {  # id -> (evento do jogo reaproveitado, legenda pt, legenda en)
     "cupim.roer": ("entity.zombie.attack_wooden_door", "Algo rói madeira", "Something gnaws wood"),
     "polvo.roubo": ("entity.item.pickup", "Algo foi surrupiado", "Something was snatched"),
     "candeia.pulso": ("block.amethyst_block.chime", "Candeia pulsa", "Candle jelly pulses"),
-    "viagem.nevoa": ("block.conduit.activate", "Névoa do mar", "Sea mist"),
 }
 
 # id, pai, icone, moldura, titulo (pt, en), descricao (pt, en), gatilho, condicoes, extra
@@ -322,12 +309,15 @@ def matou(tipo):
 
 
 CONQUISTAS = [
-    ("raiz", None, "carta_nautica", "task", ("Quebra-mar", "Breakwater"),
-     ("Há um arquipélago onde ninguém mais atende à porta.", "An archipelago where no one answers the door."),
-     tem("carta_nautica"), {}),
-    ("chegar", "raiz", "mc:oak_boat", "task", ("Terra à vista", "Land ho"),
-     ("Navegue até Vŭlnolom.", "Sail to Vŭlnolom."),
-     ("minecraft:changed_dimension", {"to": f"{NS}:vulnolom"}), {}),
+    ("raiz", None, "lanterna_candeia", "task", ("Quebra-mar", "Breakwater"),
+     ("Há ruínas onde ninguém mais atende à porta.", "There are ruins where no one answers the door."),
+     ("minecraft:tick", {}), {}),
+    ("chegar", "raiz", "mc:oak_door", "task", ("Casas vazias", "Empty houses"),
+     ("Encontre uma ruína do Quebra-mar.", "Find a ruin of the Breakwater."),
+     ("minecraft:location", {"player": [{"condition": "minecraft:entity_properties", "entity": "this",
+                                         "predicate": {"location": {"structures": [
+                                             f"{NS}:aldeia_belamaviana", f"{NS}:porto_de_bravovento",
+                                             f"{NS}:biblioteca_de_registros"]}}}]}), {}),
     ("habitos", "chegar", "mascara_linho", "task", ("Hábitos de marinheiro", "Sailor habits"),
      ("Cubra o rosto antes que seja tarde.", "Cover your face before it is too late."), tem("mascara_linho"), {}),
     ("doente", "chegar", "termometro", "task", ("Você não parece bem", "You look unwell"),
@@ -352,8 +342,6 @@ CONQUISTAS = [
     ("nau", "apito", "ancora_nau_errante", "challenge", ("O que o mar guardou", "What the sea kept"),
      ("Afunde a Nau Errante.", "Sink the Wandering Ship."), matou("nau_errante"),
      {"rewards": {"experience": 1000}}),
-    ("garrafa", "nau", "garrafa_navio", "goal", ("Capitão engarrafado", "Bottled captain"),
-     ("Leve o Navio na Garrafa.", "Take the Ship in a Bottle."), tem("garrafa_navio"), {}),
 ]
 
 
@@ -448,7 +436,6 @@ def receitas():
         moldada(nome, padrao, {"#": "carapaca_inquilino"}, categoria="equipment")
     moldada("facao_mandibula", ["M", "M", "S"], {"M": "mandibula_cupim", "S": "mc:stick"}, categoria="equipment")
     moldada("termometro", ["  G", " G ", "R  "], {"G": "mc:glass_pane", "R": "mc:redstone"})
-    solta("carta_nautica", ["mc:compass", "mc:paper", "mc:paper", "mc:paper", "mc:ink_sac", "mc:blue_dye"])
     moldada("apito_contramestre", ["CPC", "JGM"], {"C": "carapaca_inquilino", "P": "perola_bravovento",
             "J": "gel_candeia", "G": "mc:gold_ingot", "M": "mandibula_cupim"})
     solta("cha_erva_alva", ["erva_alva", "erva_alva", "mc:glass_bottle"], categoria="misc")
@@ -587,7 +574,7 @@ def saques():
           reserva([entrada("mc:string", 8, qtd(2, 6)), entrada("mc:kelp", 6, qtd(2, 8)),
                    entrada("mc:fishing_rod", 3), entrada("mc:cod", 5, qtd(1, 4), SUSPEITO),
                    entrada("linho", 6, qtd(1, 3)), entrada("mc:iron_nugget", 5, qtd(2, 8))], rolls=(2, 5)),
-          reserva([entrada("carta_nautica", 1), entrada("casaco_navegante", 1), entrada("botas_navegante", 1),
+          reserva([entrada("casaco_navegante", 1), entrada("botas_navegante", 1),
                    nada(12)]),
           reserva([mapa_do_porto(), nada(1)]))
     saque("chests/porto_da_nau", "chest",

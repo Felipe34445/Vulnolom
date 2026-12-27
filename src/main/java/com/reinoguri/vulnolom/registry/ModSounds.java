@@ -22,7 +22,6 @@ public final class ModSounds {
     public static final DeferredHolder<SoundEvent, SoundEvent> CUPIM_ROER = registrar("cupim.roer");
     public static final DeferredHolder<SoundEvent, SoundEvent> POLVO_ROUBO = registrar("polvo.roubo");
     public static final DeferredHolder<SoundEvent, SoundEvent> CANDEIA_PULSO = registrar("candeia.pulso");
-    public static final DeferredHolder<SoundEvent, SoundEvent> VIAGEM = registrar("viagem.nevoa");
 
     private static DeferredHolder<SoundEvent, SoundEvent> registrar(String nome) {
         return SOUNDS.register(nome, () -> SoundEvent.createVariableRangeEvent(Vulnolom.id(nome)));

@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_jungle",
+  "features": [
+    "vulnolom:erva_alva",
+    "vulnolom:arbusto_lume"
+  ],
+  "step": "vegetal_decoration"
+}

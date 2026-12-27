@@ -516,23 +516,6 @@ item("termometro", """
 ..wwww..........
 """, {"w": "dfeaf0", "r": "d8352c", "h": "ff9d8a"})
 
-item("carta_nautica", """
-................
-.kkppppppppppkk.
-.kkppppppppppkk.
-..pppprpppppp...
-..ppprrrppbbp...
-..pprrkrrppbp...
-..ppprrrppppp...
-..pppprppbbpp...
-..ppbpppppbpp...
-..pppbbpppppp...
-..pppppppxpxp...
-..ppppppppxpp...
-.kkpppppppxpxpk.
-.kkppppppppppkk.
-""", {"p": "e6d3a3", "k": "7b522c", "r": "a2392c", "b": "3f6ea5", "x": "b4232a"})
-
 item("fragmento_registro", """
 ................
 ...ppppp.ppp....
@@ -604,21 +587,6 @@ item("ancora_nau_errante", """
 ..r..r..ss......
 ..rrrr..........
 """, {"a": "4b5268", "f": "9aa4bd", "s": "8a5c34", "r": "e2b43e"}, contorno=0.6)
-
-item("garrafa_navio", """
-................
-................
-................
-....gggggggg....
-...ggggsggggg...
-..ggggsssggggkk.
-..gggsssssgggkkk
-..ggggsmggggggkk
-..ggbbbmbbbggkk.
-..wwwbbbbbwwwg..
-...wwwwwwwwww...
-....gggggggg....
-""", {"g": "bfe4e8", "s": "f6f1e2", "m": "5b3c22", "b": "7a5230", "w": "3f8fc4", "k": "b98a4a"})
 
 item("lanterna_candeia", """
 ................
@@ -898,12 +866,6 @@ def armaduras():
     saida["linho_layer_2"] = camada()
     # Navegante.
     a, b = camada(), camada()
-    cabeca(a, 0, 3, "ddba6c", rng)
-    for x in (0, 8, 16, 24):
-        pintar(a, x, 10, 8, 1, "2f5fa6", rng, sombra=False)
-    pintar(a, 40, 0, 8, 8, "ddba6c", rng)           # sobretopo: aba e copa
-    for x in (32, 40, 48, 56):
-        pintar(a, x, 10, 8, 1, "bd9648", rng)
     torso(a, 0, 12, "2d5594", rng)
     pintar(a, 23, 20, 2, 9, "f0ece0", rng, sombra=False)
     for y in (22, 25, 28):
@@ -949,6 +911,32 @@ def armaduras():
     return saida
 
 
+def chapeu():
+    """Textura 64x64 do modelo proprio do chapeu (ChapeuModel): aba em (0,0) e copa em (0,16)."""
+    rng = random.Random(7)
+    img = Image.new("RGBA", (64, 64), (0, 0, 0, 0))
+    palha, escura = "ddba6c", "bd9648"
+
+    def trama(x0, y0, w, h):
+        for y in range(y0, y0 + h):
+            for x in range(x0, x0 + w):
+                cor = escura if (x + 2 * y) % 5 == 0 else palha
+                img.putpixel((x, y), tom(rgb(cor), 1 + rng.uniform(-0.05, 0.05)))
+
+    trama(14, 0, 28, 14)                        # aba: faces de cima e de baixo
+    for x in range(56):                         # aba: borda
+        img.putpixel((x, 14), tom(rgb(escura), 1 + rng.uniform(-0.05, 0.05)))
+    trama(9, 16, 18, 9)                         # copa: topo e fundo
+    trama(0, 25, 36, 4)                         # copa: lados (linha 25 = alto)
+    for x in range(36):                         # fita azul junto da aba
+        for y in (27, 28):
+            img.putpixel((x, y), tom(rgb("2f5fa6"), 1 if y == 27 else 0.85))
+    for x in (13, 14):                          # fivela na frente
+        for y in (27, 28):
+            img.putpixel((x, y), rgb("f1cf55"))
+    return img
+
+
 def icone_efeito():
     """Um rosto palido e febril (18x18)."""
     img = Image.new("RGBA", (18, 18), (0, 0, 0, 0))
@@ -973,6 +961,7 @@ def gerar():
     ar = armaduras()
     for nome, img in ar.items():
         salvar(img, f"models/armor/{nome}.png")
+    salvar(chapeu(), "models/armor/chapeu_navegante.png")
     salvar(icone_efeito(), "mob_effect/febre_palida.png")
     print(f"texturas: {len(ITENS)} itens, {len(bl)} blocos, {len(ar)} camadas de armadura")
     return bl, ar
