@@ -1,0 +1,322 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "minecraft:cache_2d",
+    "argument": {
+      "type": "minecraft:add",
+      "argument1": {
+        "type": "minecraft:spline",
+        "spline": {
+          "coordinate": "vulnolom:continentes",
+          "points": [
+            {
+              "location": -1.0,
+              "value": 30.0,
+              "derivative": 0.0
+            },
+            {
+              "location": -0.3,
+              "value": 38.0,
+              "derivative": 0.0
+            },
+            {
+              "location": -0.05,
+              "value": 47.0,
+              "derivative": 0.0
+            },
+            {
+              "location": 0.07,
+              "value": 57.0,
+              "derivative": 0.0
+            },
+            {
+              "location": 0.13,
+              "value": 64.0,
+              "derivative": 0.0
+            },
+            {
+              "location": 0.19,
+              "value": 67.0,
+              "derivative": 0.0
+            },
+            {
+              "location": 0.3,
+              "value": 73.0,
+              "derivative": 0.0
+            },
+            {
+              "location": 0.5,
+              "value": 81.0,
+              "derivative": 0.0
+            },
+            {
+              "location": 1.0,
+              "value": 88.0,
+              "derivative": 0.0
+            }
+          ]
+        }
+      },
+      "argument2": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "minecraft:mul",
+          "argument1": {
+            "type": "minecraft:mul",
+            "argument1": {
+              "type": "minecraft:spline",
+              "spline": {
+                "coordinate": "vulnolom:continentes",
+                "points": [
+                  {
+                    "location": 0.22,
+                    "value": 0.0,
+                    "derivative": 0.0
+                  },
+                  {
+                    "location": 0.48,
+                    "value": 1.0,
+                    "derivative": 0.0
+                  }
+                ]
+              }
+            },
+            "argument2": {
+              "type": "minecraft:spline",
+              "spline": {
+                "coordinate": "vulnolom:reino",
+                "points": [
+                  {
+                    "location": -0.15000000000000002,
+                    "value": 0.0,
+                    "derivative": 0.0
+                  },
+                  {
+                    "location": -0.05,
+                    "value": 1.0,
+                    "derivative": 0.0
+                  }
+                ]
+              }
+            }
+          },
+          "argument2": {
+            "type": "minecraft:add",
+            "argument1": 20.0,
+            "argument2": {
+              "type": "minecraft:mul",
+              "argument1": 58.0,
+              "argument2": {
+                "type": "minecraft:clamp",
+                "input": {
+                  "type": "minecraft:add",
+                  "argument1": 1.0,
+                  "argument2": {
+                    "type": "minecraft:mul",
+                    "argument1": -3.0,
+                    "argument2": {
+                      "type": "minecraft:abs",
+                      "argument": {
+                        "type": "minecraft:noise",
+                        "noise": "vulnolom:serras",
+                        "xz_scale": 1.0,
+                        "y_scale": 0.0
+                      }
+                    }
+                  }
+                },
+                "min": 0.0,
+                "max": 1.0
+              }
+            }
+          }
+        },
+        "argument2": {
+          "type": "minecraft:add",
+          "argument1": {
+            "type": "minecraft:mul",
+            "argument1": {
+              "type": "minecraft:mul",
+              "argument1": {
+                "type": "minecraft:spline",
+                "spline": {
+                  "coordinate": "vulnolom:continentes",
+                  "points": [
+                    {
+                      "location": 0.2,
+                      "value": 0.0,
+                      "derivative": 0.0
+                    },
+                    {
+                      "location": 0.3,
+                      "value": 1.0,
+                      "derivative": 0.0
+                    }
+                  ]
+                }
+              },
+              "argument2": {
+                "type": "minecraft:add",
+                "argument1": 1.0,
+                "argument2": {
+                  "type": "minecraft:mul",
+                  "argument1": -1.0,
+                  "argument2": {
+                    "type": "minecraft:spline",
+                    "spline": {
+                      "coordinate": "vulnolom:reino",
+                      "points": [
+                        {
+                          "location": -0.15000000000000002,
+                          "value": 0.0,
+                          "derivative": 0.0
+                        },
+                        {
+                          "location": -0.05,
+                          "value": 1.0,
+                          "derivative": 0.0
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "argument2": {
+              "type": "minecraft:spline",
+              "spline": {
+                "coordinate": "vulnolom:estranheza",
+                "points": [
+                  {
+                    "location": 0.3,
+                    "value": 0.0,
+                    "derivative": 0.0
+                  },
+                  {
+                    "location": 0.34,
+                    "value": 2.0,
+                    "derivative": 0.0
+                  },
+                  {
+                    "location": 0.48,
+                    "value": 12.0,
+                    "derivative": 0.0
+                  },
+                  {
+                    "location": 0.75,
+                    "value": 58.0,
+                    "derivative": 0.0
+                  }
+                ]
+              }
+            }
+          },
+          "argument2": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:mul",
+              "argument1": {
+                "type": "minecraft:add",
+                "argument1": 1.0,
+                "argument2": {
+                  "type": "minecraft:mul",
+                  "argument1": -1.0,
+                  "argument2": {
+                    "type": "minecraft:spline",
+                    "spline": {
+                      "coordinate": "vulnolom:reino",
+                      "points": [
+                        {
+                          "location": -0.15000000000000002,
+                          "value": 0.0,
+                          "derivative": 0.0
+                        },
+                        {
+                          "location": -0.05,
+                          "value": 1.0,
+                          "derivative": 0.0
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "argument2": {
+                "type": "minecraft:spline",
+                "spline": {
+                  "coordinate": "vulnolom:continentes",
+                  "points": [
+                    {
+                      "location": 0.07,
+                      "value": 0.0,
+                      "derivative": 0.0
+                    },
+                    {
+                      "location": 0.18,
+                      "value": -2.0,
+                      "derivative": 0.0
+                    },
+                    {
+                      "location": 0.4,
+                      "value": -8.0,
+                      "derivative": 0.0
+                    }
+                  ]
+                }
+              }
+            },
+            "argument2": {
+              "type": "minecraft:mul",
+              "argument1": {
+                "type": "minecraft:spline",
+                "spline": {
+                  "coordinate": "vulnolom:umidade",
+                  "points": [
+                    {
+                      "location": 0.16999999999999998,
+                      "value": 0.0,
+                      "derivative": 0.0
+                    },
+                    {
+                      "location": 0.3,
+                      "value": 1.0,
+                      "derivative": 0.0
+                    }
+                  ]
+                }
+              },
+              "argument2": {
+                "type": "minecraft:spline",
+                "spline": {
+                  "coordinate": "vulnolom:continentes",
+                  "points": [
+                    {
+                      "location": -0.36,
+                      "value": 0.0,
+                      "derivative": 0.0
+                    },
+                    {
+                      "location": -0.16,
+                      "value": 13.0,
+                      "derivative": 0.0
+                    },
+                    {
+                      "location": 0.0,
+                      "value": 10.0,
+                      "derivative": 0.0
+                    },
+                    {
+                      "location": 0.13,
+                      "value": 0.0,
+                      "derivative": 0.0
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

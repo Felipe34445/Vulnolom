@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "vulnolom:block/trelica_belamavia"
+  },
+  "render_type": "minecraft:cutout"
+}

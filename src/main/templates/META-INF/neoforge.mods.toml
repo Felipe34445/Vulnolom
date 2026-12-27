@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+logoFile="vulnolom.png"
+authors="Reino Guri"
+description='''
+O arquipélago do Quebra-mar, depois da Febre Pálida: casas mobiliadas, mercados cheios
+e ninguém para atender à porta. Navegue até Vŭlnolom, sobreviva à peste, desaloje os novos
+inquilinos e enfrente A Nau Errante.
+'''
+
+[[dependencies.${mod_id}]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="minecraft"
+type="required"
+versionRange="${minecraft_version_range}"
+ordering="NONE"
+side="BOTH"

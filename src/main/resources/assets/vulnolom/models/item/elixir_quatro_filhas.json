@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "vulnolom:item/elixir_quatro_filhas"
+  }
+}

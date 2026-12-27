@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "vulnolom:fragmento_registro",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.vulnolom.registros.title"
+    },
+    "description": {
+      "translate": "advancements.vulnolom.registros.description"
+    },
+    "frame": "task",
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false
+  },
+  "criteria": {
+    "feito": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "vulnolom:fragmento_registro"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "feito"
+    ]
+  ],
+  "parent": "vulnolom:chegar"
+}

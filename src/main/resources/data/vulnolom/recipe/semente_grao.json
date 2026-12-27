@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "vulnolom:grao_belamavia"
+    }
+  ],
+  "result": {
+    "id": "vulnolom:semente_grao",
+    "count": 2
+  }
+}

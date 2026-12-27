@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": {
+    "item": "vulnolom:carne_caranguejo_crua"
+  },
+  "result": {
+    "id": "vulnolom:carne_caranguejo_cozida"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

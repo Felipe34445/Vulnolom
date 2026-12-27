@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "vulnolom:grao_belamavia"
+    }
+  },
+  "result": {
+    "id": "vulnolom:pao_colheita",
+    "count": 1
+  }
+}

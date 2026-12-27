@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "minecraft:leather"
+    },
+    {
+      "item": "minecraft:leather"
+    },
+    {
+      "item": "vulnolom:linho"
+    },
+    {
+      "item": "vulnolom:linho"
+    }
+  ],
+  "result": {
+    "id": "vulnolom:luvas_marinheiro",
+    "count": 1
+  }
+}

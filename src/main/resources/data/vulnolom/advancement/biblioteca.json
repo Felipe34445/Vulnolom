@@ -1,0 +1,42 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:bookshelf",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.vulnolom.biblioteca.title"
+    },
+    "description": {
+      "translate": "advancements.vulnolom.biblioteca.description"
+    },
+    "frame": "task",
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false
+  },
+  "criteria": {
+    "feito": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": "vulnolom:biblioteca_de_registros"
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "feito"
+    ]
+  ],
+  "parent": "vulnolom:registros"
+}

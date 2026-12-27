@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "vulnolom:tentaculo_cru"
+  },
+  "result": {
+    "id": "vulnolom:tentaculo_grelhado"
+  },
+  "experience": 0.35,
+  "cookingtime": 600
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "# #",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "vulnolom:carapaca_inquilino"
+    }
+  },
+  "result": {
+    "id": "vulnolom:peitoral_carapaca",
+    "count": 1
+  }
+}

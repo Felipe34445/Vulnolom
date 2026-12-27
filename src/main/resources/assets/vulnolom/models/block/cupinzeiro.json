@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "vulnolom:block/cupinzeiro_topo",
+    "side": "vulnolom:block/cupinzeiro_lado"
+  }
+}

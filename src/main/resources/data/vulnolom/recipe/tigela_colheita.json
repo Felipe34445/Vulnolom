@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "item": "vulnolom:grao_belamavia"
+    },
+    {
+      "item": "vulnolom:fruta_lume"
+    },
+    {
+      "item": "minecraft:carrot"
+    },
+    {
+      "tag": "minecraft:fishes"
+    }
+  ],
+  "result": {
+    "id": "vulnolom:tigela_colheita",
+    "count": 1
+  }
+}

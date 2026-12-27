@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CPC",
+    "JGM"
+  ],
+  "key": {
+    "C": {
+      "item": "vulnolom:carapaca_inquilino"
+    },
+    "P": {
+      "item": "vulnolom:perola_bravovento"
+    },
+    "J": {
+      "item": "vulnolom:gel_candeia"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "M": {
+      "item": "vulnolom:mandibula_cupim"
+    }
+  },
+  "result": {
+    "id": "vulnolom:apito_contramestre",
+    "count": 1
+  }
+}

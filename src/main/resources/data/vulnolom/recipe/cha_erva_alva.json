@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "vulnolom:erva_alva"
+    },
+    {
+      "item": "vulnolom:erva_alva"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "result": {
+    "id": "vulnolom:cha_erva_alva",
+    "count": 1
+  }
+}

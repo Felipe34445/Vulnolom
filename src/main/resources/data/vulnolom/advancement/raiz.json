@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "vulnolom:carta_nautica",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.vulnolom.raiz.title"
+    },
+    "description": {
+      "translate": "advancements.vulnolom.raiz.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": true,
+    "hidden": false,
+    "background": "minecraft:textures/block/dark_prismarine.png"
+  },
+  "criteria": {
+    "feito": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "vulnolom:carta_nautica"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "feito"
+    ]
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "type": "vulnolom:vulnolom",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "vulnolom:arquipelago",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "biomes": [
+        {
+          "biome": "vulnolom:mar_quebrado",
+          "parameters": {
+            "temperature": [
+              -1.2,
+              1.2
+            ],
+            "humidity": [
+              -1.2,
+              0.22
+            ],
+            "continentalness": [
+              -1.2,
+              0.13
+            ],
+            "weirdness": [
+              -1.2,
+              1.2
+            ],
+            "erosion": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "vulnolom:recife_das_perolas",
+          "parameters": {
+            "temperature": [
+              -1.2,
+              1.2
+            ],
+            "humidity": [
+              0.22,
+              1.2
+            ],
+            "continentalness": [
+              -1.2,
+              0.13
+            ],
+            "weirdness": [
+              -1.2,
+              1.2
+            ],
+            "erosion": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "vulnolom:praia_de_bravovento",
+          "parameters": {
+            "temperature": [
+              -1.2,
+              -0.1
+            ],
+            "humidity": [
+              -1.2,
+              1.2
+            ],
+            "continentalness": [
+              0.13,
+              0.19
+            ],
+            "weirdness": [
+              -1.2,
+              1.2
+            ],
+            "erosion": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "vulnolom:campos_de_bravovento",
+          "parameters": {
+            "temperature": [
+              -1.2,
+              -0.1
+            ],
+            "humidity": [
+              -1.2,
+              1.2
+            ],
+            "continentalness": [
+              0.19,
+              0.33
+            ],
+            "weirdness": [
+              -1.2,
+              0.34
+            ],
+            "erosion": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "vulnolom:campos_de_bravovento",
+          "parameters": {
+            "temperature": [
+              -1.2,
+              -0.1
+            ],
+            "humidity": [
+              -1.2,
+              1.2
+            ],
+            "continentalness": [
+              0.33,
+              1.2
+            ],
+            "weirdness": [
+              -1.2,
+              0.34
+            ],
+            "erosion": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "vulnolom:espinhos_de_bravovento",
+          "parameters": {
+            "temperature": [
+              -1.2,
+              -0.1
+            ],
+            "humidity": [
+              -1.2,
+              1.2
+            ],
+            "continentalness": [
+              0.19,
+              0.33
+            ],
+            "weirdness": [
+              0.34,
+              1.2
+            ],
+            "erosion": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "vulnolom:espinhos_de_bravovento",
+          "parameters": {
+            "temperature": [
+              -1.2,
+              -0.1
+            ],
+            "humidity": [
+              -1.2,
+              1.2
+            ],
+            "continentalness": [
+              0.33,
+              1.2
+            ],
+            "weirdness": [
+              0.34,
+              1.2
+            ],
+            "erosion": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "vulnolom:selva_de_belamavia",
+          "parameters": {
+            "temperature": [
+              -0.1,
+              1.2
+            ],
+            "humidity": [
+              -1.2,
+              1.2
+            ],
+            "continentalness": [
+              0.13,
+              0.19
+            ],
+            "weirdness": [
+              -1.2,
+              1.2
+            ],
+            "erosion": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "vulnolom:selva_de_belamavia",
+          "parameters": {
+            "temperature": [
+              -0.1,
+              1.2
+            ],
+            "humidity": [
+              -1.2,
+              1.2
+            ],
+            "continentalness": [
+              0.19,
+              0.33
+            ],
+            "weirdness": [
+              -1.2,
+              1.2
+            ],
+            "erosion": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "vulnolom:montes_de_belamavia",
+          "parameters": {
+            "temperature": [
+              -0.1,
+              1.2
+            ],
+            "humidity": [
+              -1.2,
+              1.2
+            ],
+            "continentalness": [
+              0.33,
+              1.2
+            ],
+            "weirdness": [
+              -1.2,
+              1.2
+            ],
+            "erosion": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        }
+      ]
+    }
+  }
+}

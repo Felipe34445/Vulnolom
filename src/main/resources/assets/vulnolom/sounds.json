@@ -1,0 +1,119 @@
+{
+  "febre.tosse": {
+    "subtitle": "subtitles.vulnolom.febre.tosse",
+    "sounds": [
+      {
+        "name": "minecraft:entity.panda.sneeze",
+        "type": "event"
+      }
+    ]
+  },
+  "febre.alivio": {
+    "subtitle": "subtitles.vulnolom.febre.alivio",
+    "sounds": [
+      {
+        "name": "minecraft:block.brewing_stand.brew",
+        "type": "event"
+      }
+    ]
+  },
+  "nau.sino": {
+    "subtitle": "subtitles.vulnolom.nau.sino",
+    "sounds": [
+      {
+        "name": "minecraft:block.bell.use",
+        "type": "event"
+      }
+    ]
+  },
+  "ancora.arremesso": {
+    "subtitle": "subtitles.vulnolom.ancora.arremesso",
+    "sounds": [
+      {
+        "name": "minecraft:item.trident.throw",
+        "type": "event"
+      }
+    ]
+  },
+  "ancora.impacto": {
+    "subtitle": "subtitles.vulnolom.ancora.impacto",
+    "sounds": [
+      {
+        "name": "minecraft:block.anvil.land",
+        "type": "event"
+      }
+    ]
+  },
+  "nau.rugido": {
+    "subtitle": "subtitles.vulnolom.nau.rugido",
+    "sounds": [
+      {
+        "name": "minecraft:entity.ravager.roar",
+        "type": "event"
+      }
+    ]
+  },
+  "nau.canhao": {
+    "subtitle": "subtitles.vulnolom.nau.canhao",
+    "sounds": [
+      {
+        "name": "minecraft:entity.generic.explode",
+        "type": "event"
+      }
+    ]
+  },
+  "nau.morte": {
+    "subtitle": "subtitles.vulnolom.nau.morte",
+    "sounds": [
+      {
+        "name": "minecraft:entity.elder_guardian.death",
+        "type": "event"
+      }
+    ]
+  },
+  "caranguejo.clique": {
+    "subtitle": "subtitles.vulnolom.caranguejo.clique",
+    "sounds": [
+      {
+        "name": "minecraft:block.bone_block.hit",
+        "type": "event"
+      }
+    ]
+  },
+  "cupim.roer": {
+    "subtitle": "subtitles.vulnolom.cupim.roer",
+    "sounds": [
+      {
+        "name": "minecraft:entity.zombie.attack_wooden_door",
+        "type": "event"
+      }
+    ]
+  },
+  "polvo.roubo": {
+    "subtitle": "subtitles.vulnolom.polvo.roubo",
+    "sounds": [
+      {
+        "name": "minecraft:entity.item.pickup",
+        "type": "event"
+      }
+    ]
+  },
+  "candeia.pulso": {
+    "subtitle": "subtitles.vulnolom.candeia.pulso",
+    "sounds": [
+      {
+        "name": "minecraft:block.amethyst_block.chime",
+        "type": "event"
+      }
+    ]
+  },
+  "viagem.nevoa": {
+    "subtitle": "subtitles.vulnolom.viagem.nevoa",
+    "sounds": [
+      {
+        "name": "minecraft:block.conduit.activate",
+        "type": "event"
+      }
+    ]
+  }
+}

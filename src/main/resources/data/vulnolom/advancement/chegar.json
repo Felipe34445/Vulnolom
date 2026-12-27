@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:oak_boat",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.vulnolom.chegar.title"
+    },
+    "description": {
+      "translate": "advancements.vulnolom.chegar.description"
+    },
+    "frame": "task",
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false
+  },
+  "criteria": {
+    "feito": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "vulnolom:vulnolom"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "feito"
+    ]
+  ],
+  "parent": "vulnolom:raiz"
+}

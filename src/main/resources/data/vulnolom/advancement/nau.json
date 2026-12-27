@@ -1,0 +1,43 @@
+{
+  "display": {
+    "icon": {
+      "id": "vulnolom:ancora_nau_errante",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.vulnolom.nau.title"
+    },
+    "description": {
+      "translate": "advancements.vulnolom.nau.description"
+    },
+    "frame": "challenge",
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false
+  },
+  "criteria": {
+    "feito": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "vulnolom:nau_errante"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "feito"
+    ]
+  ],
+  "parent": "vulnolom:apito",
+  "rewards": {
+    "experience": 1000
+  }
+}

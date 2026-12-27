@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "item": "vulnolom:carne_caranguejo_cozida"
+    },
+    {
+      "item": "vulnolom:tentaculo_grelhado"
+    },
+    {
+      "item": "minecraft:potato"
+    },
+    {
+      "item": "minecraft:dried_kelp"
+    }
+  ],
+  "result": {
+    "id": "vulnolom:caldeirada_porto",
+    "count": 1
+  }
+}

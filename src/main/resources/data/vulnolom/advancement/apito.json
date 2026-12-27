@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "vulnolom:apito_contramestre",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.vulnolom.apito.title"
+    },
+    "description": {
+      "translate": "advancements.vulnolom.apito.description"
+    },
+    "frame": "goal",
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false
+  },
+  "criteria": {
+    "feito": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "vulnolom:apito_contramestre"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "feito"
+    ]
+  ],
+  "parent": "vulnolom:perola"
+}

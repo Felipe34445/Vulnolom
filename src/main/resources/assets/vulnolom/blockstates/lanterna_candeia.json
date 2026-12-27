@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "vulnolom:block/lanterna_candeia"
+    },
+    "hanging=true": {
+      "model": "vulnolom:block/lanterna_candeia_pendurada"
+    }
+  }
+}

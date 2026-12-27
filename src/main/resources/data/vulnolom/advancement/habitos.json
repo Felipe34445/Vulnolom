@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "vulnolom:mascara_linho",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.vulnolom.habitos.title"
+    },
+    "description": {
+      "translate": "advancements.vulnolom.habitos.description"
+    },
+    "frame": "task",
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false
+  },
+  "criteria": {
+    "feito": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "vulnolom:mascara_linho"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "feito"
+    ]
+  ],
+  "parent": "vulnolom:chegar"
+}

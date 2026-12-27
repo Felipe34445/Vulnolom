@@ -1,0 +1,298 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 3,
+        "max": 6
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "vulnolom:linho",
+          "weight": 8,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "vulnolom:grao_belamavia",
+          "weight": 8,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "vulnolom:semente_grao",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "vulnolom:fruta_lume",
+          "weight": 6,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "vulnolom:erva_alva",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bread",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            },
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "vulnolom:procedencia_desconhecida": true
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "vulnolom:conserva_esquecida",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "vulnolom:procedencia_desconhecida": true
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:emerald",
+          "weight": 3,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "vulnolom:mascara_linho",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "vulnolom:cha_erva_alva",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 8
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "vulnolom:fragmento_registro",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "vulnolom:pagina": 1
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "vulnolom:fragmento_registro",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "vulnolom:pagina": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "vulnolom:fragmento_registro",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "vulnolom:pagina": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "vulnolom:fragmento_registro",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "vulnolom:pagina": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "vulnolom:fragmento_registro",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "vulnolom:pagina": 5
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "vulnolom:fragmento_registro",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "vulnolom:pagina": 6
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "vulnolom:fragmento_registro",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "vulnolom:pagina": 7
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "vulnolom:fragmento_registro",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "vulnolom:pagina": 8
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "vulnolom:fragmento_registro",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "vulnolom:pagina": 9
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "vulnolom:fragmento_registro",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "vulnolom:pagina": 10
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "vulnolom:fragmento_registro",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "vulnolom:pagina": 11
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 50
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " F ",
+    "JCP",
+    " A "
+  ],
+  "key": {
+    "F": {
+      "item": "vulnolom:fruta_lume"
+    },
+    "J": {
+      "item": "vulnolom:gel_candeia"
+    },
+    "C": {
+      "item": "vulnolom:cha_erva_alva"
+    },
+    "P": {
+      "item": "vulnolom:perola_bravovento"
+    },
+    "A": {
+      "item": "vulnolom:erva_alva"
+    }
+  },
+  "result": {
+    "id": "vulnolom:elixir_quatro_filhas",
+    "count": 1
+  }
+}

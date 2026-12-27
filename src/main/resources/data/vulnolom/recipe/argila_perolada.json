@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "#P#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:clay"
+    },
+    "P": {
+      "item": "vulnolom:perola_bravovento"
+    }
+  },
+  "result": {
+    "id": "vulnolom:argila_perolada",
+    "count": 8
+  }
+}

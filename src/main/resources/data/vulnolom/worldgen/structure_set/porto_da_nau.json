@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "vulnolom:porto_da_nau",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 28,
+    "separation": 12,
+    "salt": 918273645
+  }
+}

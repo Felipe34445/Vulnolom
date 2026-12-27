@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "vulnolom:perola_bravovento",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.vulnolom.perola.title"
+    },
+    "description": {
+      "translate": "advancements.vulnolom.perola.description"
+    },
+    "frame": "task",
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false
+  },
+  "criteria": {
+    "feito": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "vulnolom:perola_bravovento"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "feito"
+    ]
+  ],
+  "parent": "vulnolom:despejo"
+}

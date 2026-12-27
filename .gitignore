@@ -1,0 +1,11 @@
+.gradle/
+build/
+run/
+runs/
+.idea/
+*.iml
+out/
+bin/
+.vscode/
+.DS_Store
+__pycache__/

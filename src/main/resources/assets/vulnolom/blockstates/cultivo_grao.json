@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "age=0": {
+      "model": "vulnolom:block/cultivo_grao_stage0"
+    },
+    "age=1": {
+      "model": "vulnolom:block/cultivo_grao_stage1"
+    },
+    "age=2": {
+      "model": "vulnolom:block/cultivo_grao_stage2"
+    },
+    "age=3": {
+      "model": "vulnolom:block/cultivo_grao_stage3"
+    },
+    "age=4": {
+      "model": "vulnolom:block/cultivo_grao_stage4"
+    },
+    "age=5": {
+      "model": "vulnolom:block/cultivo_grao_stage5"
+    },
+    "age=6": {
+      "model": "vulnolom:block/cultivo_grao_stage6"
+    },
+    "age=7": {
+      "model": "vulnolom:block/cultivo_grao_stage7"
+    }
+  }
+}
