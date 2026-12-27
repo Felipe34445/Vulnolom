@@ -2,6 +2,9 @@ name: Compilar o mod
 
 on: [push, pull_request, workflow_dispatch]
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -17,3 +20,15 @@ jobs:
         with:
           name: vulnolom-jar
           path: build/libs/*.jar
+      - name: Publicar o .jar em Releases
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="v$(grep '^mod_version=' gradle.properties | cut -d= -f2)"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" build/libs/*.jar --clobber
+          else
+            gh release create "$TAG" build/libs/*.jar --target "$GITHUB_SHA" --prerelease \
+              --title "Vulnolom $TAG" --notes "Versao de teste para Minecraft 1.21.1 com NeoForge 21.1."
+          fi

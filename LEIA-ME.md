@@ -2,7 +2,7 @@
 
 Mod para **Minecraft 1.21.1 / NeoForge 21.1.x**, versão 1.0.0.
 
-> **Estado atual: o código ainda não foi compilado nem testado dentro do jogo.** Ele passou por conferência estática (sintaxe, imports, assinaturas de métodos e referências entre os arquivos), mas isso não substitui compilar e jogar. Faça um teste em um mundo novo antes de levar para o server. Se a compilação der erro, envie o texto do erro para que seja corrigido.
+> **Estado atual: compila sem erros no GitHub, mas ainda não foi jogado.** Faça um teste em um mundo novo antes de levar para o server. O `.jar` pronto fica em **Releases**.
 
 ## Como compilar
 
