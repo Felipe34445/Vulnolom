@@ -50,7 +50,7 @@ Os baús dos bares e deques de Bravovento podem ter um mapa para o Porto da Nau.
 
 ## Criaturas
 
-São raras de propósito: há um limite por região.
+São raras de propósito: aparecem perto de você no bioma certo (leva um minuto ou dois) e só há uma de cada tipo por região. Para mais ou menos bichos, mude `frequenciaDasCriaturas` na configuração.
 
 | Criatura | Onde | Mecânica | Dá |
 |---|---|---|---|
@@ -90,7 +90,7 @@ Comandos (precisam de permissão de operador):
 ```
 
 - `/gamerule vulnolomContagio false` impede novas infecções (útil fora de eventos).
-- Configurações em `<mundo>/serverconfig/vulnolom-server.toml`: duração dos estágios, chances de contágio, `febrePodeMatar`, `curaHabilitada`, `animaisAdoecem` (desligado, para não matar fazendas), `cadaveres`, `cupimRoiBlocos` e `vidaNauErrante` (até 1024).
+- Configurações em `<mundo>/serverconfig/vulnolom-server.toml`: duração dos estágios, chances de contágio, `febrePodeMatar`, `curaHabilitada`, `animaisAdoecem` (desligado, para não matar fazendas), `cadaveres`, `cupimRoiBlocos`, `frequenciaDasCriaturas` e `vidaNauErrante` (até 1024).
 - Para RP, considere `febrePodeMatar = false` até combinar a morte de personagens.
 
 ## Invenções que não estão na lore original

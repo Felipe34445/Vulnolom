@@ -165,8 +165,7 @@ public class PolvoGatuno extends Monster {
 
     public static boolean podeNascer(EntityType<PolvoGatuno> type, ServerLevelAccessor level,
             MobSpawnType spawnType, BlockPos pos, RandomSource random) {
-        if (level.getDifficulty() == Difficulty.PEACEFUL
-                || !Raridade.permite(PolvoGatuno.class, level, spawnType, pos, random, 10, 96)) {
+        if (level.getDifficulty() == Difficulty.PEACEFUL) {
             return false;
         }
         boolean agua = level.getFluidState(pos).is(FluidTags.WATER) && pos.getY() > level.getSeaLevel() - 8;
@@ -289,5 +288,11 @@ public class PolvoGatuno extends Monster {
                 getNavigation().moveTo(destino.x, destino.y, destino.z, 1.35D);
             }
         }
+    }
+
+    /** Continua existindo enquanto houver jogador a menos de 80 blocos. */
+    @Override
+    public boolean removeWhenFarAway(double distancia) {
+        return distancia > 6400.0D;
     }
 }

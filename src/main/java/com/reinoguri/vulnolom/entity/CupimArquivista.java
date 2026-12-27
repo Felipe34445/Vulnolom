@@ -133,8 +133,7 @@ public class CupimArquivista extends Monster {
     public static boolean podeNascer(EntityType<CupimArquivista> type, ServerLevelAccessor level,
             MobSpawnType spawnType, BlockPos pos, RandomSource random) {
         return level.getDifficulty() != Difficulty.PEACEFUL
-                && Mob.checkMobSpawnRules(type, level, spawnType, pos, random)
-                && Raridade.permite(CupimArquivista.class, level, spawnType, pos, random, 4, 64);
+                && Mob.checkMobSpawnRules(type, level, spawnType, pos, random);
     }
 
     /** Sem isto, um Monster so nasce no escuro. */
@@ -211,5 +210,11 @@ public class CupimArquivista extends Monster {
                 digestao = 400;
             }
         }
+    }
+
+    /** Continua existindo enquanto houver jogador a menos de 80 blocos. */
+    @Override
+    public boolean removeWhenFarAway(double distancia) {
+        return distancia > 6400.0D;
     }
 }

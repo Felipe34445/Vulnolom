@@ -20,6 +20,7 @@ public final class VulnolomConfig {
     public static final ModConfigSpec.IntValue DIAS_DECOMPOSICAO;
     public static final ModConfigSpec.IntValue VIDA_CHEFE;
     public static final ModConfigSpec.BooleanValue CUPIM_ROI;
+    public static final ModConfigSpec.DoubleValue FREQUENCIA_CRIATURAS;
 
     static {
         ModConfigSpec.Builder b = new ModConfigSpec.Builder();
@@ -52,6 +53,8 @@ public final class VulnolomConfig {
         b.comment("Criaturas").push("criaturas");
         CUPIM_ROI = b.comment("Cupins-arquivistas podem roer blocos de madeira (tambem respeita mobGriefing).")
                 .define("cupimRoiBlocos", true);
+        FREQUENCIA_CRIATURAS = b.comment("Quanto as criaturas aparecem. 0 desliga, 0.5 e metade, 2 e o dobro.")
+                .defineInRange("frequenciaDasCriaturas", 1.0D, 0.0D, 3.0D);
         b.pop();
         b.comment("Chefe").push("chefe");
         VIDA_CHEFE = b.comment("Vida maxima da Nau Errante.").defineInRange("vidaNauErrante", 900, 100, 1024);

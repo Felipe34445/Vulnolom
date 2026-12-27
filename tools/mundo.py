@@ -109,25 +109,12 @@ PLANTAS = {
     "ostras": (["minecraft:warm_ocean", "minecraft:lukewarm_ocean", "minecraft:deep_lukewarm_ocean"], ["ostras"]),
 }
 
-# criatura: (biomas, peso, minimo, maximo). Alem do peso, cada uma limita quantas nascem por regiao (Raridade).
-CRIATURAS = {
-    "caranguejo_inquilino": (["minecraft:beach", "minecraft:snowy_beach", "minecraft:stony_shore"], 4, 1, 1),
-    "polvo_gatuno": (["minecraft:warm_ocean", "minecraft:lukewarm_ocean", "minecraft:deep_lukewarm_ocean"], 2, 1, 1),
-    "cupim_arquivista": ("#minecraft:is_jungle", 8, 1, 2),
-    "agua_viva_candeia": ("#minecraft:is_ocean", 4, 1, 1),
-}
-
-
 def gerar():
     vegetacao()
     for nome, (biomas, features) in PLANTAS.items():
         salvar(f"neoforge/biome_modifier/plantas_{nome}.json", {
             "type": "neoforge:add_features", "biomes": biomas,
             "features": [f"{NS}:{f}" for f in features], "step": "vegetal_decoration"})
-    for nome, (biomas, peso, a, b) in CRIATURAS.items():
-        salvar(f"neoforge/biome_modifier/spawn_{nome}.json", {
-            "type": "neoforge:add_spawns", "biomes": biomas,
-            "spawners": {"type": f"{NS}:{nome}", "weight": peso, "minCount": a, "maxCount": b}})
     print("mundo gerado")
 
 

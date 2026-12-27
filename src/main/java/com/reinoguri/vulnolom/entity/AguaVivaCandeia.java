@@ -112,8 +112,7 @@ public class AguaVivaCandeia extends FlyingMob {
     public static boolean podeNascer(EntityType<AguaVivaCandeia> type, ServerLevelAccessor level,
             MobSpawnType spawnType, BlockPos pos, RandomSource random) {
         return level.getLevel().isNight() && level.getBlockState(pos).isAir()
-                && level.getFluidState(pos.below()).is(FluidTags.WATER)
-                && Raridade.permite(AguaVivaCandeia.class, level, spawnType, pos, random, 4, 64);
+                && level.getFluidState(pos.below()).is(FluidTags.WATER);
     }
 
     @Override
@@ -124,5 +123,11 @@ public class AguaVivaCandeia extends FlyingMob {
     @Override
     protected SoundEvent getDeathSound() {
         return SoundEvents.PUFFER_FISH_DEATH;
+    }
+
+    /** Continua existindo enquanto houver jogador a menos de 80 blocos. */
+    @Override
+    public boolean removeWhenFarAway(double distancia) {
+        return distancia > 6400.0D;
     }
 }

@@ -195,8 +195,7 @@ public class CaranguejoInquilino extends Monster {
     public static boolean podeNascer(EntityType<CaranguejoInquilino> type, ServerLevelAccessor level,
             MobSpawnType spawnType, BlockPos pos, RandomSource random) {
         return level.getDifficulty() != Difficulty.PEACEFUL
-                && Mob.checkMobSpawnRules(type, level, spawnType, pos, random)
-                && Raridade.permite(CaranguejoInquilino.class, level, spawnType, pos, random, 8, 80);
+                && Mob.checkMobSpawnRules(type, level, spawnType, pos, random);
     }
 
     /** Sem isto, um Monster so nasce no escuro. */
@@ -218,5 +217,11 @@ public class CaranguejoInquilino extends Monster {
     @Override
     protected SoundEvent getDeathSound() {
         return SoundEvents.TURTLE_DEATH;
+    }
+
+    /** Continua existindo enquanto houver jogador a menos de 80 blocos. */
+    @Override
+    public boolean removeWhenFarAway(double distancia) {
+        return distancia > 6400.0D;
     }
 }

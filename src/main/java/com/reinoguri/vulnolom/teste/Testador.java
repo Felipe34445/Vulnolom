@@ -146,6 +146,9 @@ public final class Testador {
             cmd(s, "summon minecraft:armor_stand 1 200 3 {Rotation:[135f,0f]," + chapeu + "}");
         });
         foto(100, "1_chapeu");
+        passo(10, () -> mc.options.setCameraType(net.minecraft.client.CameraType.THIRD_PERSON_FRONT));
+        foto(60, "1_chapeu_jogador");
+        passo(10, () -> mc.options.setCameraType(net.minecraft.client.CameraType.FIRST_PERSON));
         servidor(10, (s, p) -> {
             cmd(s, "kill @e[type=minecraft:armor_stand]");
             cmd(s, "summon vulnolom:caranguejo_inquilino 4 200 6 {NoAI:1b,Rotation:[180f,0f]}");
