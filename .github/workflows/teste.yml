@@ -1,0 +1,43 @@
+name: Teste no jogo
+on:
+  push:
+    branches: [teste]
+
+permissions:
+  contents: write
+
+jobs:
+  jogo:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Tela virtual
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq xvfb libgl1-mesa-dri libopenal1 > /dev/null
+      - name: Compilar
+        run: chmod +x gradlew && ./gradlew --no-daemon build
+      - name: Jogar o roteiro
+        run: |
+          mkdir -p run/config
+          printf 'onboardAccessibility:false\npauseOnLostFocus:false\nrenderDistance:8\nsimulationDistance:8\nmaxFps:20\nsoundCategory_master:0.0\ntutorialStep:none\nnarrator:0\n' > run/options.txt
+          printf 'earlyWindowControl = false\n' > run/config/fml.toml
+          VULNOLOM_TESTE=1 timeout 1800 xvfb-run -a -s "-screen 0 1280x720x24" ./gradlew --no-daemon runClient > teste.log 2>&1 || echo "codigo $?"
+      - name: Guardar resultados
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir res
+          cp run/screenshots/*.png res/ 2>/dev/null || true
+          grep -E "TESTE|/ERROR\]|/FATAL\]|Exception|vulnolom|Can't keep up|BUILD " teste.log | head -600 > res/log.txt || true
+          tail -60 teste.log > res/fim.txt || true
+          cd res
+          git init -q -b teste-resultados
+          git add -A
+          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm resultados
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}" teste-resultados
