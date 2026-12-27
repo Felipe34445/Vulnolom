@@ -1,0 +1,60 @@
+[22:54:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Killed 2 entities]
+[22:54:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Summoned new Tenant Crab]
+[22:54:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Summoned new Pilfering Octopus]
+[22:54:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Summoned new Archivist Termite]
+[22:54:28] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Summoned new Candle Jellyfish]
+TESTE foto 2_criaturas
+[22:54:33] [Server thread/INFO] [minecraft/MinecraftServer]: Killed 234 entities
+[22:54:33] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Killed 234 entities]
+TESTE locate aldeia_belamaviana 40 ms, a 794 blocos -560, 0, 416
+TESTE foto 3_aldeia_belamaviana
+TESTE locate porto_de_bravovento 3 ms, a 400 blocos -256, 0, -224
+TESTE foto 3_porto_de_bravovento
+TESTE locate biblioteca_de_registros 0 ms, a 208 blocos 112, 0, -240
+TESTE foto 3_biblioteca_de_registros
+TESTE locate porto_da_nau 5 ms, a 365 blocos -240, 0, 112
+TESTE foto 3_porto_da_nau
+[22:56:19] [Server thread/INFO] [minecraft/MinecraftServer]: Killed 70 entities
+[22:56:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Killed 70 entities]
+TESTE spawn praia apos 2 min de dia: {}
+[22:58:18] [Server thread/INFO] [minecraft/MinecraftServer]: Set the time to 18000
+[22:58:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Set the time to 18000]
+TESTE spawn praia mais 1 min de noite: {vulnolom:caranguejo_inquilino=1}
+[22:59:18] [Server thread/INFO] [minecraft/MinecraftServer]: Set the time to 6000
+[22:59:18] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Set the time to 6000]
+[22:59:20] [Server thread/INFO] [minecraft/MinecraftServer]: Killed 232 entities
+[22:59:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Killed 232 entities]
+TESTE spawn oceano_morno apos 2 min de dia: {vulnolom:polvo_gatuno=1}
+[23:01:19] [Server thread/INFO] [minecraft/MinecraftServer]: Set the time to 18000
+[23:01:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Set the time to 18000]
+TESTE spawn oceano_morno mais 1 min de noite: {vulnolom:polvo_gatuno=1}
+[23:02:19] [Server thread/INFO] [minecraft/MinecraftServer]: Set the time to 6000
+[23:02:19] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Set the time to 6000]
+[23:02:20] [Server thread/INFO] [minecraft/MinecraftServer]: Killed 150 entities
+[23:02:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Killed 150 entities]
+TESTE spawn selva apos 2 min de dia: {vulnolom:cupim_arquivista=1}
+[23:04:20] [Server thread/INFO] [minecraft/MinecraftServer]: Set the time to 18000
+[23:04:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Set the time to 18000]
+TESTE spawn selva mais 1 min de noite: {vulnolom:cupim_arquivista=1}
+[23:05:20] [Server thread/INFO] [minecraft/MinecraftServer]: Set the time to 6000
+[23:05:20] [Render thread/INFO] [minecraft/ChatComponent]: [System] [CHAT] [Server: Set the time to 6000]
+TESTE fim
+[23:05:22] [Render thread/INFO] [minecraft/Minecraft]: Stopping!
+[23:05:22] [Server thread/INFO] [minecraft/ServerGamePacketListenerImpl]: Dev lost connection: Disconnected
+[23:05:22] [Server thread/INFO] [minecraft/MinecraftServer]: Dev left the game
+[23:05:22] [Server thread/INFO] [minecraft/ServerCommonPacketListenerImpl]: Stopping singleplayer server as player logged out
+[23:05:22] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[23:05:22] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[23:05:22] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[23:05:23] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[teste]'/minecraft:overworld
+[23:05:23] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[teste]'/minecraft:the_end
+[23:05:23] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[teste]'/minecraft:the_nether
+[23:05:23] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (teste): All chunks are saved
+[23:05:23] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[23:05:23] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[23:05:23] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1798412006758.json
+
+BUILD SUCCESSFUL in 12m
+8 actionable tasks: 4 executed, 4 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.2.1/userguide/configuration_cache_enabling.html
