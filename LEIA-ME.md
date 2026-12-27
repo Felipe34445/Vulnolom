@@ -1,8 +1,8 @@
 # Vŭlnolom: A Febre Pálida
 
-Mod para **Minecraft 1.21.1 / NeoForge 21.1.x**, versão 1.0.0.
+Mod para **Minecraft 1.21.1 / NeoForge 21.1.x**, versão 1.1.0.
 
-> **Estado atual: compila sem erros no GitHub, mas ainda não foi jogado.** Faça um teste em um mundo novo antes de levar para o server. O `.jar` pronto fica em **Releases**.
+> Versão 1.1.0. Faça um teste em um mundo novo antes de levar para o server. O `.jar` pronto fica em **Releases**.
 
 ## Como compilar
 
@@ -11,19 +11,26 @@ Mod para **Minecraft 1.21.1 / NeoForge 21.1.x**, versão 1.0.0.
 2. Abra a aba **Actions** e espere "Compilar o mod" terminar.
 3. Baixe o artefato `vulnolom-jar`.
 
-**No PC:** instale o Java 21 (JDK) e, dentro da pasta, rode `gradlew.bat build` (Windows) ou `./gradlew build` (Linux/Mac). O mod sai em `build/libs/vulnolom-1.0.0.jar`. Para testar direto: `gradlew runClient`.
+**No PC:** instale o Java 21 (JDK) e, dentro da pasta, rode `gradlew.bat build` (Windows) ou `./gradlew build` (Linux/Mac). O mod sai em `build/libs/vulnolom-1.1.0.jar`. Para testar direto: `gradlew runClient`.
 
 ## Como instalar
 
 Instale o NeoForge 21.1.x e coloque o `.jar` na pasta `mods`, **no servidor e em cada jogador**.
 
-No `server.properties`, use `allow-flight=true`, senão o bote voador pode expulsar quem estiver nele. O Minecraft pode mostrar o aviso de "configurações experimentais" por causa da dimensão nova.
+Se vier da primeira versão, **crie um mundo novo**: aquele mundo tinha uma dimensão própria que não existe mais e pode não abrir. As estruturas só aparecem em áreas ainda não exploradas.
 
-## Primeiros passos
+## Onde encontrar
 
-1. Crie a **Carta Náutica**: bússola, 3 papéis, bolsa de tinta e corante azul.
-2. Entre em um barco, no oceano do mundo normal.
-3. Use a Carta. O barco leva você a Vŭlnolom. Use de novo (em um barco) para voltar.
+Tudo fica no mundo normal.
+
+| Estrutura | Biomas | Comando |
+|---|---|---|
+| Aldeia Belamaviana | selva, savana, planície | `/locate structure vulnolom:aldeia_belamaviana` |
+| Biblioteca de Registros | floresta, selva, planície, campina | `/locate structure vulnolom:biblioteca_de_registros` |
+| Porto de Bravovento | praia, pântano, planície | `/locate structure vulnolom:porto_de_bravovento` |
+| Porto da Nau (chefe) | oceano | `/locate structure vulnolom:porto_da_nau` |
+
+Os baús dos bares e deques de Bravovento podem ter um mapa para o Porto da Nau.
 
 ## A Febre Pálida
 
@@ -34,7 +41,7 @@ No `server.properties`, use `allow-flight=true`, senão o bote voador pode expul
 | Declínio | Vida máxima cai aos poucos, cura reduzida |
 | Morte | O jogador deixa um corpo que se decompõe em 3 dias; animais somem |
 
-- **Contágio:** pelo ar (perto e à vista), por comida de procedência desconhecida e ao abrir baús abandonados em Vŭlnolom.
+- **Contágio:** pelo ar (perto e à vista), por comida de procedência desconhecida e ao abrir pela primeira vez os baús das ruínas.
 - **Proteção:** máscara de linho, luvas (mão secundária) ou o conjunto de navegante. Reduzem o risco, nunca zeram.
 - **Higiene:** lave o item suspeito jogando na água ou usando em um caldeirão com água.
 - **Termômetro:** mede a sua febre ou a de outra pessoa.
@@ -43,16 +50,14 @@ No `server.properties`, use `allow-flight=true`, senão o bote voador pode expul
 
 ## Criaturas
 
-| Criatura | Mecânica | Dá |
-|---|---|---|
-| Caranguejo-Inquilino | Esconde-se na casca: machado em barril e baú, picareta em vaso | Carapaça, carne |
-| Polvo Gatuno | Rouba o item da mão ou da cabeça e foge para a água. Bata para recuperar | Tentáculo, às vezes chapéu |
-| Cupim Arquivista | Rói madeira | Mandíbula, páginas de registro |
-| Água-Viva Candeia | Aparece à noite; ao apanhar, faz tudo ao redor brilhar | Gel (também colhido com frasco de vidro) |
+São raras de propósito: aparecem perto de você no bioma certo (leva um minuto ou dois) e só há uma de cada tipo por região. Para mais ou menos bichos, mude `frequenciaDasCriaturas` na configuração.
 
-## Lugares
-
-Aldeia Belamaviana, Biblioteca de Registros, Porto de Bravovento e **Porto da Nau** (arena do chefe). Os baús dos bares e deques de Bravovento podem ter um mapa para a arena. Administradores podem usar `/locate structure vulnolom:porto_da_nau`.
+| Criatura | Onde | Mecânica | Dá |
+|---|---|---|---|
+| Caranguejo-Inquilino | praias | Esconde-se na casca: machado em barril e baú, picareta em vaso | Carapaça, carne |
+| Polvo Gatuno | oceanos mornos | Rouba o item da mão ou da cabeça e foge. Bata para recuperar | Tentáculo, às vezes chapéu |
+| Cupim Arquivista | selvas e cupinzeiros | Rói madeira | Mandíbula, páginas de registro |
+| Água-Viva Candeia | oceano, à noite | Ao apanhar, faz tudo ao redor brilhar | Gel (também com frasco de vidro) |
 
 ## O chefe: A Nau Errante
 
@@ -69,11 +74,9 @@ Um caranguejo gigante que veste um dos navios desaparecidos de Bravovento. **900
 ## Recompensas
 
 - **Âncora da Nau Errante:** inquebrável. Clique direito lança a âncora (puxa inimigos ou puxa você). Agachado, salta e desce com onda de choque. Sem dano de queda.
-- **Navio na Garrafa:** um bote voador particular. A bordo, use a garrafa para disparar o canhão.
-
 ## Também no mod
 
-Armaduras de linho, navegante e carapaça; Facão de Mandíbula; Pão da Colheita, Tigela do Dia da Colheita, Caldeirada do Porto, Fruta-Lume e outras comidas; estuques nas cores de Belamavia, treliça, argila perolada, pedra caiada, lanterna de candeia; 11 fragmentos de registro e 12 conquistas. As receitas aparecem no livro de receitas ou no JEI.
+Armaduras de linho, navegante e carapaça; Facão de Mandíbula; Pão da Colheita, Tigela do Dia da Colheita, Caldeirada do Porto, Fruta-Lume e outras comidas; estuques nas cores de Belamavia, treliça, argila perolada, pedra caiada, lanterna de candeia; 11 fragmentos de registro e 11 conquistas. As receitas aparecem no livro de receitas ou no JEI.
 
 ## Para quem administra o RP
 
@@ -84,12 +87,10 @@ Comandos (precisam de permissão de operador):
 /febrepalida infectar <jogadores> [1-3]
 /febrepalida curar <jogadores>
 /febrepalida imunizar <jogadores> <segundos>
-/vulnolom ir
-/vulnolom voltar
 ```
 
 - `/gamerule vulnolomContagio false` impede novas infecções (útil fora de eventos).
-- Configurações em `<mundo>/serverconfig/vulnolom-server.toml`: duração dos estágios, chances de contágio, `febrePodeMatar`, `curaHabilitada`, `animaisAdoecemForaDeVulnolom`, `cadaveres`, `cupimRoiBlocos` e `vidaNauErrante` (até 1024).
+- Configurações em `<mundo>/serverconfig/vulnolom-server.toml`: duração dos estágios, chances de contágio, `febrePodeMatar`, `curaHabilitada`, `animaisAdoecem` (desligado, para não matar fazendas), `cadaveres`, `cupimRoiBlocos`, `frequenciaDasCriaturas` e `vidaNauErrante` (até 1024).
 - Para RP, considere `febrePodeMatar = false` até combinar a morte de personagens.
 
 ## Invenções que não estão na lore original
@@ -99,7 +100,9 @@ Revise antes de tratar como canônico:
 - o Elixir das Quatro Filhas e o chá de erva-alva;
 - o chefe ser um dos navios desaparecidos de Bravovento;
 - o texto dos fragmentos de registro;
-- as criaturas, o Porto da Nau e a viagem pela Carta Náutica.
+- as criaturas e o Porto da Nau.
+
+Na lore, Vŭlnolom é um arquipélago separado. No mod, as ruínas ficam espalhadas pelo mundo normal.
 
 Fonte Branca não aparece no mod, porque ainda não foi escrita.
 

@@ -1,7 +1,7 @@
 {
   "display": {
     "icon": {
-      "id": "minecraft:oak_boat",
+      "id": "minecraft:oak_door",
       "count": 1
     },
     "title": {
@@ -17,9 +17,23 @@
   },
   "criteria": {
     "feito": {
-      "trigger": "minecraft:changed_dimension",
+      "trigger": "minecraft:location",
       "conditions": {
-        "to": "vulnolom:vulnolom"
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "vulnolom:aldeia_belamaviana",
+                  "vulnolom:porto_de_bravovento",
+                  "vulnolom:biblioteca_de_registros"
+                ]
+              }
+            }
+          }
+        ]
       }
     }
   },

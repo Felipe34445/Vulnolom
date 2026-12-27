@@ -1,6 +1,9 @@
 {
   "values": [
-    "vulnolom:selva_de_belamavia",
-    "vulnolom:montes_de_belamavia"
+    "#minecraft:is_forest",
+    "#minecraft:is_jungle",
+    "minecraft:plains",
+    "minecraft:sunflower_plains",
+    "minecraft:meadow"
   ]
 }

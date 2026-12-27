@@ -106,14 +106,5 @@
         "type": "event"
       }
     ]
-  },
-  "viagem.nevoa": {
-    "subtitle": "subtitles.vulnolom.viagem.nevoa",
-    "sounds": [
-      {
-        "name": "minecraft:block.conduit.activate",
-        "type": "event"
-      }
-    ]
   }
 }

@@ -1,7 +1,7 @@
 {
   "display": {
     "icon": {
-      "id": "vulnolom:carta_nautica",
+      "id": "vulnolom:lanterna_candeia",
       "count": 1
     },
     "title": {
@@ -18,14 +18,8 @@
   },
   "criteria": {
     "feito": {
-      "trigger": "minecraft:inventory_changed",
-      "conditions": {
-        "items": [
-          {
-            "items": "vulnolom:carta_nautica"
-          }
-        ]
-      }
+      "trigger": "minecraft:tick",
+      "conditions": {}
     }
   },
   "requirements": [

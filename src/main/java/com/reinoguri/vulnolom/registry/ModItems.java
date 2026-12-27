@@ -2,9 +2,7 @@ package com.reinoguri.vulnolom.registry;
 
 import com.reinoguri.vulnolom.Vulnolom;
 import com.reinoguri.vulnolom.item.AncoraItem;
-import com.reinoguri.vulnolom.item.CartaNauticaItem;
 import com.reinoguri.vulnolom.item.DicaItem;
-import com.reinoguri.vulnolom.item.GarrafaNavioItem;
 import com.reinoguri.vulnolom.item.RegistroItem;
 import com.reinoguri.vulnolom.item.RemedioItem;
 import com.reinoguri.vulnolom.item.TermometroItem;
@@ -12,8 +10,11 @@ import net.minecraft.core.Holder;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.ArmorItem;
 import net.minecraft.world.item.ArmorMaterial;
@@ -72,8 +73,16 @@ public final class ModItems {
             armadura("mascara_linho", ModArmor.LINHO, ArmorItem.Type.HELMET, 8);
     public static final DeferredItem<Item> LUVAS_MARINHEIRO = ITEMS.register("luvas_marinheiro",
             () -> new DicaItem(new Item.Properties().stacksTo(1)));
-    public static final DeferredItem<Item> CHAPEU_NAVEGANTE =
-            armadura("chapeu_navegante", ModArmor.NAVEGANTE, ArmorItem.Type.HELMET, 18);
+    public static final DeferredItem<Item> CHAPEU_NAVEGANTE = ITEMS.register("chapeu_navegante",
+            () -> new ArmorItem(ModArmor.NAVEGANTE, ArmorItem.Type.HELMET,
+                    new Item.Properties().durability(ArmorItem.Type.HELMET.getDurability(18))) {
+                /** O chapeu tem modelo proprio, com aba, e por isso textura propria. */
+                @Override
+                public ResourceLocation getArmorTexture(ItemStack stack, Entity entity, EquipmentSlot slot,
+                        ArmorMaterial.Layer layer, boolean innerModel) {
+                    return Vulnolom.id("textures/models/armor/chapeu_navegante.png");
+                }
+            });
     public static final DeferredItem<Item> CASACO_NAVEGANTE =
             armadura("casaco_navegante", ModArmor.NAVEGANTE, ArmorItem.Type.CHESTPLATE, 18);
     public static final DeferredItem<Item> CALCAS_NAVEGANTE =
@@ -92,8 +101,6 @@ public final class ModItems {
     // Utilidades
     public static final DeferredItem<Item> TERMOMETRO = ITEMS.register("termometro",
             () -> new TermometroItem(new Item.Properties().stacksTo(1)));
-    public static final DeferredItem<Item> CARTA_NAUTICA = ITEMS.register("carta_nautica",
-            () -> new CartaNauticaItem(new Item.Properties().stacksTo(1)));
     public static final DeferredItem<Item> REGISTRO = ITEMS.register("fragmento_registro",
             () -> new RegistroItem(new Item.Properties().stacksTo(1)));
     public static final DeferredItem<Item> APITO = ITEMS.register("apito_contramestre",
@@ -108,8 +115,6 @@ public final class ModItems {
                     .attributes(SwordItem.createAttributes(Tiers.NETHERITE, 13, -3.0F))
                     .component(DataComponents.UNBREAKABLE, new Unbreakable(true))
                     .fireResistant().rarity(Rarity.EPIC)));
-    public static final DeferredItem<Item> GARRAFA_NAVIO = ITEMS.register("garrafa_navio",
-            () -> new GarrafaNavioItem(new Item.Properties().stacksTo(1).fireResistant().rarity(Rarity.EPIC)));
 
     // Ovos geradores
     public static final DeferredItem<Item> OVO_CARANGUEJO = ITEMS.register("ovo_caranguejo_inquilino",

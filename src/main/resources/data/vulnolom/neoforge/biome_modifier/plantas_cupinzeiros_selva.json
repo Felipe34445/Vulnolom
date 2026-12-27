@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_jungle",
+  "features": [
+    "vulnolom:cupinzeiros"
+  ],
+  "step": "vegetal_decoration"
+}

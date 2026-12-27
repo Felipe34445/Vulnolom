@@ -15,11 +15,12 @@ public final class VulnolomConfig {
     public static final ModConfigSpec.DoubleValue CHANCE_RECIPIENTE;
     public static final ModConfigSpec.BooleanValue MORTE;
     public static final ModConfigSpec.BooleanValue CURA;
-    public static final ModConfigSpec.BooleanValue ANIMAIS_FORA;
+    public static final ModConfigSpec.BooleanValue ANIMAIS;
     public static final ModConfigSpec.BooleanValue CADAVERES;
     public static final ModConfigSpec.IntValue DIAS_DECOMPOSICAO;
     public static final ModConfigSpec.IntValue VIDA_CHEFE;
     public static final ModConfigSpec.BooleanValue CUPIM_ROI;
+    public static final ModConfigSpec.DoubleValue FREQUENCIA_CRIATURAS;
 
     static {
         ModConfigSpec.Builder b = new ModConfigSpec.Builder();
@@ -42,8 +43,8 @@ public final class VulnolomConfig {
                 .define("febrePodeMatar", true);
         CURA = b.comment("Se falso, o Elixir das Quatro Filhas nao cura.")
                 .define("curaHabilitada", true);
-        ANIMAIS_FORA = b.comment("Se verdadeiro, animais de sangue quente tambem adoecem FORA de Vulnolom. Cuidado com fazendas.")
-                .define("animaisAdoecemForaDeVulnolom", false);
+        ANIMAIS = b.comment("Se verdadeiro, animais de sangue quente tambem pegam a febre. Cuidado com fazendas.")
+                .define("animaisAdoecem", false);
         CADAVERES = b.comment("Jogadores mortos pela febre deixam um cadaver que se decompoe.")
                 .define("cadaveres", true);
         DIAS_DECOMPOSICAO = b.comment("Dias do jogo ate o cadaver desaparecer.")
@@ -52,6 +53,8 @@ public final class VulnolomConfig {
         b.comment("Criaturas").push("criaturas");
         CUPIM_ROI = b.comment("Cupins-arquivistas podem roer blocos de madeira (tambem respeita mobGriefing).")
                 .define("cupimRoiBlocos", true);
+        FREQUENCIA_CRIATURAS = b.comment("Quanto as criaturas aparecem. 0 desliga, 0.5 e metade, 2 e o dobro.")
+                .defineInRange("frequenciaDasCriaturas", 1.0D, 0.0D, 3.0D);
         b.pop();
         b.comment("Chefe").push("chefe");
         VIDA_CHEFE = b.comment("Vida maxima da Nau Errante.").defineInRange("vidaNauErrante", 900, 100, 1024);

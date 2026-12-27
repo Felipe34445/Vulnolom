@@ -5,7 +5,6 @@ import com.reinoguri.vulnolom.VulnolomConfig;
 import com.reinoguri.vulnolom.entity.Cadaver;
 import com.reinoguri.vulnolom.registry.ModAttachments;
 import com.reinoguri.vulnolom.registry.ModComponents;
-import com.reinoguri.vulnolom.travel.Dimensoes;
 import java.util.ArrayList;
 import java.util.List;
 import net.minecraft.ChatFormatting;
@@ -49,10 +48,6 @@ public final class FebreEventos {
         if (entidade instanceof LivingEntity vivo) {
             if (vivo.hasData(ModAttachments.INFECCAO)) {
                 Febre.tickPorSegundo(vivo, vivo.getData(ModAttachments.INFECCAO));
-            } else if (!(vivo instanceof Player) && vivo.level().dimension() == Dimensoes.VULNOLOM
-                    && vivo.getType().is(Febre.SANGUE_QUENTE) && vivo.getRandom().nextInt(600) == 0) {
-                // Animais levados as ilhas acabam adoecendo, como os antigos.
-                Febre.tentarInfectar(vivo, 1.0F, Protecao.Via.AR);
             }
         } else if (entidade instanceof ItemEntity item && item.isInWater()
                 && suspeito(item.getItem())) {
@@ -97,9 +92,11 @@ public final class FebreEventos {
             return;
         }
 
-        if (!level.isClientSide && level.dimension() == Dimensoes.VULNOLOM) {
+        if (!level.isClientSide) {
             BlockEntity be = level.getBlockEntity(pos);
-            if (be instanceof RandomizableContainer recipiente && recipiente.getLootTable() != null) {
+            // So os recipientes ainda lacrados das ruinas do mod oferecem risco.
+            if (be instanceof RandomizableContainer recipiente && recipiente.getLootTable() != null
+                    && recipiente.getLootTable().location().getNamespace().equals(Vulnolom.MODID)) {
                 Febre.tentarInfectar(event.getEntity(), (float) (double) VulnolomConfig.CHANCE_RECIPIENTE.get(),
                         Protecao.Via.CONTATO);
             }

@@ -1,6 +1,10 @@
 {
   "values": [
-    "vulnolom:campos_de_bravovento",
-    "vulnolom:praia_de_bravovento"
+    "#minecraft:is_beach",
+    "minecraft:stony_shore",
+    "minecraft:swamp",
+    "minecraft:mangrove_swamp",
+    "minecraft:plains",
+    "minecraft:sunflower_plains"
   ]
 }

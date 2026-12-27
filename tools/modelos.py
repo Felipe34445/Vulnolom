@@ -669,26 +669,6 @@ def nau():
     return Modelo("nau_errante", "NauErranteModel", "NauErrante", partes, anim)
 
 
-def bote():
-    madeira = tabuas((168, 122, 74))
-    mastro = tabuas((96, 66, 42))
-    partes = [
-        Parte("casco", (0, 24, 0), [Caixa(-8, -4, -11, 16, 4, 22, casco_navio), Caixa(-9, -9, -12, 2, 5, 24, casco_navio),
-                                    Caixa(7, -9, -12, 2, 5, 24, casco_navio), Caixa(-7, -9, 10, 14, 5, 2, casco_navio),
-                                    Caixa(-7, -9, -12, 14, 5, 2, casco_navio), Caixa(-5, -8, -17, 10, 4, 5, casco_navio),
-                                    Caixa(-1, -10, -24, 2, 2, 8, madeira), Caixa(-7, -5, 3, 14, 1, 4, madeira)]),
-        Parte("mastro", (0, 20, -5), [Caixa(-1, -30, -1, 2, 30, 2, mastro), Caixa(-10, -27, -2, 20, 1, 1, mastro)]),
-        Parte("vela", (0, -26, -2), [Caixa(-9, 0, -1, 18, 15, 1, vela)], pai="mastro"),
-        Parte("flamula", (0, -30, 0), [Caixa(0, -3, 0, 1, 4, 8, bandeira)], pai="mastro"),
-        Parte("canhao", (0, 14, -11), [Caixa(-2, -2, -5, 4, 4, 7, ferro)]),
-    ]
-    anim = """
-        root.getChild("mastro").getChild("vela").xRot += 0.08F + Mth.sin(ageInTicks * 0.1F) * 0.06F;
-        root.getChild("mastro").getChild("flamula").yRot += Mth.sin(ageInTicks * 0.3F) * 0.35F;
-        root.getChild("casco").zRot += Mth.sin(ageInTicks * 0.05F) * 0.02F;"""
-    return Modelo("bote_voador", "BoteModel", "BoteVoador", partes, anim)
-
-
 def cadaver():
     partes = [
         Parte("corpo", (0, 24, 0), [Caixa(-4, -6, -15, 8, 6, 7, linho), Caixa(-6, -5, -8, 12, 5, 11, linho),
@@ -698,7 +678,7 @@ def cadaver():
     return Modelo("cadaver", "CadaverModel", "Cadaver", partes, "")
 
 
-MODELOS = [caranguejo, polvo, cupim, candeia, nau, bote, cadaver]
+MODELOS = [caranguejo, polvo, cupim, candeia, nau, cadaver]
 
 
 # ------------------------------------------------------------------ saidas
