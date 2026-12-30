@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "livida:torre_do_vigia",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 14,
+    "separation": 5,
+    "salt": 640118003,
+    "exclusion_zone": {
+      "other_set": "livida:santuario_da_mae_raiz",
+      "chunk_count": 5
+    }
+  }
+}

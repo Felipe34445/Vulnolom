@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "livida:item/cetro_da_mae_raiz"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "livida:semente_livida",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.livida.semente.title"
+    },
+    "description": {
+      "translate": "advancements.livida.semente.description"
+    },
+    "frame": "task",
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false
+  },
+  "criteria": {
+    "feito": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "livida:semente_livida"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "feito"
+    ]
+  ],
+  "parent": "livida:toco"
+}

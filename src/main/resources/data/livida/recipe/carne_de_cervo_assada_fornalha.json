@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": {
+    "item": "livida:carne_de_cervo_crua"
+  },
+  "result": {
+    "id": "livida:carne_de_cervo_assada"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

@@ -1,0 +1,84 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.5,
+  "downfall": 0.4,
+  "effects": {
+    "fog_color": 10263202,
+    "sky_color": 10263202,
+    "water_color": 9080476,
+    "water_fog_color": 2302763,
+    "grass_color": 12895420,
+    "foliage_color": 12895420,
+    "particle": {
+      "options": {
+        "type": "minecraft:white_ash"
+      },
+      "probability": 0.012
+    },
+    "mood_sound": {
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 4000,
+      "block_search_extent": 8,
+      "offset": 2.0
+    },
+    "music": {
+      "sound": "minecraft:music.overworld.deep_dark",
+      "min_delay": 6000,
+      "max_delay": 18000,
+      "replace_current_music": false
+    }
+  },
+  "carvers": {
+    "air": [
+      "minecraft:cave",
+      "minecraft:cave_extra_underground",
+      "minecraft:canyon"
+    ]
+  },
+  "features": [
+    [],
+    [],
+    [
+      "minecraft:amethyst_geode",
+      "livida:pedra_de_ambar"
+    ],
+    [
+      "minecraft:monster_room",
+      "minecraft:monster_room_deep"
+    ],
+    [],
+    [],
+    [
+      "minecraft:ore_dirt",
+      "minecraft:ore_gravel",
+      "minecraft:ore_tuff",
+      "minecraft:ore_coal_upper",
+      "minecraft:ore_coal_lower",
+      "minecraft:ore_iron_upper",
+      "minecraft:ore_iron_middle",
+      "minecraft:ore_iron_small",
+      "minecraft:ore_gold",
+      "minecraft:ore_redstone",
+      "minecraft:ore_diamond",
+      "minecraft:ore_diamond_buried",
+      "minecraft:ore_lapis",
+      "minecraft:ore_copper",
+      "livida:minerio_de_ambar"
+    ],
+    [],
+    [
+      "minecraft:spring_water"
+    ],
+    [
+      "livida:arvores_do_bosque",
+      "livida:capim_palido",
+      "livida:flor_fantasma",
+      "livida:arbusto_rubro",
+      "minecraft:glow_lichen",
+      "minecraft:brown_mushroom_normal"
+    ],
+    []
+  ],
+  "spawners": {},
+  "spawn_costs": {}
+}

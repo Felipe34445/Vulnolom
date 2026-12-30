@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "item": "livida:po_de_traca"
+    },
+    {
+      "item": "livida:fruto_rubro"
+    }
+  ],
+  "result": {
+    "id": "livida:tonico_de_cor",
+    "count": 1
+  }
+}

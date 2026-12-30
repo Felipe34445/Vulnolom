@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "hanging=false": {
+      "model": "livida:block/lampiao_de_ambar"
+    },
+    "hanging=true": {
+      "model": "livida:block/lampiao_de_ambar_pendurado"
+    }
+  }
+}

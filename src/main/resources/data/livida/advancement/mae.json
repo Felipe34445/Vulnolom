@@ -1,0 +1,43 @@
+{
+  "display": {
+    "icon": {
+      "id": "livida:coracao_da_mae_raiz",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.livida.mae.title"
+    },
+    "description": {
+      "translate": "advancements.livida.mae.description"
+    },
+    "frame": "challenge",
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false
+  },
+  "criteria": {
+    "feito": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "livida:mae_raiz"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "feito"
+    ]
+  ],
+  "parent": "livida:brasa",
+  "rewards": {
+    "experience": 1500
+  }
+}

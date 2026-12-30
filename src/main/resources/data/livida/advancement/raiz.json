@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "livida:flor_fantasma",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.livida.raiz.title"
+    },
+    "description": {
+      "translate": "advancements.livida.raiz.description"
+    },
+    "frame": "task",
+    "announce_to_chat": false,
+    "show_toast": false,
+    "hidden": false,
+    "background": "livida:textures/block/tronco_livido.png"
+  },
+  "criteria": {
+    "feito": {
+      "trigger": "minecraft:tick",
+      "conditions": {}
+    }
+  },
+  "requirements": [
+    [
+      "feito"
+    ]
+  ]
+}

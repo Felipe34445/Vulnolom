@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:wheat"
+    },
+    {
+      "item": "minecraft:wheat"
+    },
+    {
+      "item": "livida:ambar_vivo"
+    }
+  ],
+  "result": {
+    "id": "livida:pao_de_ambar",
+    "count": 2
+  }
+}

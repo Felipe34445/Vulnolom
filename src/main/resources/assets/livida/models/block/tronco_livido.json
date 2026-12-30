@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "livida:block/tronco_livido_top",
+    "side": "livida:block/tronco_livido"
+  }
+}

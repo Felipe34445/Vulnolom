@@ -1,0 +1,42 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "lado": "livida:block/braseiro_lado",
+    "topo": "livida:block/braseiro_topo_aceso",
+    "particle": "livida:block/braseiro_lado"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        0,
+        1
+      ],
+      "to": [
+        15,
+        12,
+        15
+      ],
+      "faces": {
+        "down": {
+          "texture": "#lado"
+        },
+        "up": {
+          "texture": "#topo"
+        },
+        "north": {
+          "texture": "#lado"
+        },
+        "south": {
+          "texture": "#lado"
+        },
+        "east": {
+          "texture": "#lado"
+        },
+        "west": {
+          "texture": "#lado"
+        }
+      }
+    }
+  ]
+}

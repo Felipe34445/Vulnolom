@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "livida:vila_das_lanternas",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 18,
+    "separation": 7,
+    "salt": 640118004,
+    "exclusion_zone": {
+      "other_set": "livida:santuario_da_mae_raiz",
+      "chunk_count": 5
+    }
+  }
+}

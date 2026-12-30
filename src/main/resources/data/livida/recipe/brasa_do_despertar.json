@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " T ",
+    "CAL",
+    " G "
+  ],
+  "key": {
+    "T": {
+      "item": "livida:po_de_traca"
+    },
+    "C": {
+      "item": "livida:cerne_oco"
+    },
+    "A": {
+      "item": "livida:ambar_vivo"
+    },
+    "L": {
+      "item": "livida:lasca_de_lembranca"
+    },
+    "G": {
+      "item": "livida:galho_lanterneiro"
+    }
+  },
+  "result": {
+    "id": "livida:brasa_do_despertar",
+    "count": 1
+  }
+}

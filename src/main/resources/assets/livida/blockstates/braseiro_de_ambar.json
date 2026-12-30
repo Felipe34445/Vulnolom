@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=true": {
+      "model": "livida:block/braseiro_de_ambar"
+    },
+    "lit=false": {
+      "model": "livida:block/braseiro_de_ambar_apagado"
+    }
+  }
+}

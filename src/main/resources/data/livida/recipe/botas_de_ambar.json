@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "A A",
+    "A A"
+  ],
+  "key": {
+    "A": {
+      "item": "livida:ambar_vivo"
+    }
+  },
+  "result": {
+    "id": "livida:botas_de_ambar",
+    "count": 1
+  }
+}

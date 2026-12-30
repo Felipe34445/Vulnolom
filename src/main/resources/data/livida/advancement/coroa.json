@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "livida:coroa_da_aurora",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.livida.coroa.title"
+    },
+    "description": {
+      "translate": "advancements.livida.coroa.description"
+    },
+    "frame": "goal",
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false
+  },
+  "criteria": {
+    "feito": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "livida:coroa_da_aurora"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "feito"
+    ]
+  ],
+  "parent": "livida:mae"
+}

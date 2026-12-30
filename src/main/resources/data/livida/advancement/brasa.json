@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "livida:brasa_do_despertar",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.livida.brasa.title"
+    },
+    "description": {
+      "translate": "advancements.livida.brasa.description"
+    },
+    "frame": "task",
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false
+  },
+  "criteria": {
+    "feito": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "livida:brasa_do_despertar"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "feito"
+    ]
+  ],
+  "parent": "livida:vila"
+}

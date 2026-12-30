@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "livida:tronco_livido"
+    }
+  ],
+  "result": {
+    "id": "livida:tabuas_lividas",
+    "count": 4
+  }
+}

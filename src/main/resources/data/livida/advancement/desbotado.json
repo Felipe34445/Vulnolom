@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "livida:po_de_traca",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.livida.desbotado.title"
+    },
+    "description": {
+      "translate": "advancements.livida.desbotado.description"
+    },
+    "frame": "task",
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false
+  },
+  "criteria": {
+    "feito": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "source_entity": {
+            "type": "livida:traca_palida"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "feito"
+    ]
+  ],
+  "parent": "livida:mata"
+}

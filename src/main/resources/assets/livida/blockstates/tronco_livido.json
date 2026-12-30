@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "axis=y": [
+      {
+        "model": "livida:block/tronco_livido",
+        "weight": 14
+      },
+      {
+        "model": "livida:block/tronco_livido_olho"
+      }
+    ],
+    "axis=x": {
+      "model": "livida:block/tronco_livido_deitado",
+      "x": 90,
+      "y": 90
+    },
+    "axis=z": {
+      "model": "livida:block/tronco_livido_deitado",
+      "x": 90
+    }
+  }
+}

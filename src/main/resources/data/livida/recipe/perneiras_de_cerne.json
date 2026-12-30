@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "TCT",
+    "T T",
+    "T T"
+  ],
+  "key": {
+    "T": {
+      "item": "livida:tabuas_lividas"
+    },
+    "C": {
+      "item": "livida:cerne_oco"
+    }
+  },
+  "result": {
+    "id": "livida:perneiras_de_cerne",
+    "count": 1
+  }
+}

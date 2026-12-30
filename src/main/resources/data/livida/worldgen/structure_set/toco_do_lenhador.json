@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "livida:toco_do_lenhador",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 16,
+    "separation": 6,
+    "salt": 640118001
+  }
+}

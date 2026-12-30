@@ -1,0 +1,128 @@
+{
+  "febre.pegar": {
+    "subtitle": "subtitles.livida.febre.pegar",
+    "sounds": [
+      {
+        "name": "minecraft:entity.warden.heartbeat",
+        "type": "event"
+      }
+    ]
+  },
+  "febre.alivio": {
+    "subtitle": "subtitles.livida.febre.alivio",
+    "sounds": [
+      {
+        "name": "minecraft:block.amethyst_block.resonate",
+        "type": "event"
+      }
+    ]
+  },
+  "portal.crescer": {
+    "subtitle": "subtitles.livida.portal.crescer",
+    "sounds": [
+      {
+        "name": "minecraft:block.sculk_catalyst.bloom",
+        "type": "event"
+      }
+    ]
+  },
+  "traca.asas": {
+    "subtitle": "subtitles.livida.traca.asas",
+    "sounds": [
+      {
+        "name": "minecraft:entity.phantom.flap",
+        "type": "event"
+      }
+    ]
+  },
+  "oco.engolir": {
+    "subtitle": "subtitles.livida.oco.engolir",
+    "sounds": [
+      {
+        "name": "minecraft:entity.generic.eat",
+        "type": "event"
+      }
+    ]
+  },
+  "oco.cuspir": {
+    "subtitle": "subtitles.livida.oco.cuspir",
+    "sounds": [
+      {
+        "name": "minecraft:entity.llama.spit",
+        "type": "event"
+      }
+    ]
+  },
+  "cervo.chamado": {
+    "subtitle": "subtitles.livida.cervo.chamado",
+    "sounds": [
+      {
+        "name": "minecraft:block.amethyst_block.chime",
+        "type": "event"
+      }
+    ]
+  },
+  "reflexo.sussurro": {
+    "subtitle": "subtitles.livida.reflexo.sussurro",
+    "sounds": [
+      {
+        "name": "minecraft:ambient.cave",
+        "type": "event"
+      }
+    ]
+  },
+  "mae.despertar": {
+    "subtitle": "subtitles.livida.mae.despertar",
+    "sounds": [
+      {
+        "name": "minecraft:entity.warden.emerge",
+        "type": "event"
+      }
+    ]
+  },
+  "mae.golpe": {
+    "subtitle": "subtitles.livida.mae.golpe",
+    "sounds": [
+      {
+        "name": "minecraft:entity.zombie.attack_wooden_door",
+        "type": "event"
+      }
+    ]
+  },
+  "mae.gemido": {
+    "subtitle": "subtitles.livida.mae.gemido",
+    "sounds": [
+      {
+        "name": "minecraft:entity.warden.ambient",
+        "type": "event"
+      }
+    ]
+  },
+  "mae.florada": {
+    "subtitle": "subtitles.livida.mae.florada",
+    "sounds": [
+      {
+        "name": "minecraft:entity.warden.sonic_charge",
+        "type": "event"
+      }
+    ]
+  },
+  "mae.morte": {
+    "subtitle": "subtitles.livida.mae.morte",
+    "sounds": [
+      {
+        "name": "minecraft:entity.warden.death",
+        "type": "event"
+      }
+    ]
+  },
+  "raiz.brotar": {
+    "subtitle": "subtitles.livida.raiz.brotar",
+    "sounds": [
+      {
+        "name": "minecraft:block.mangrove_roots.break",
+        "type": "event"
+      }
+    ]
+  }
+}

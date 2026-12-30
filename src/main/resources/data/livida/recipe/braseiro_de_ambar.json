@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TAT",
+    "TTT"
+  ],
+  "key": {
+    "T": {
+      "item": "minecraft:tuff"
+    },
+    "A": {
+      "item": "livida:ambar_vivo"
+    }
+  },
+  "result": {
+    "id": "livida:braseiro_de_ambar",
+    "count": 1
+  }
+}

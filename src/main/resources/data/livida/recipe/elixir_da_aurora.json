@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "item": "livida:lasca_de_lembranca"
+    },
+    {
+      "item": "livida:cerne_oco"
+    },
+    {
+      "item": "livida:po_de_traca"
+    },
+    {
+      "item": "livida:fruto_rubro"
+    }
+  ],
+  "result": {
+    "id": "livida:elixir_da_aurora",
+    "count": 1
+  }
+}

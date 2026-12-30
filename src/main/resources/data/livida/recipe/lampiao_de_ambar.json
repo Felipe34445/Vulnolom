@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "NNN",
+    "NAN",
+    "NNN"
+  ],
+  "key": {
+    "N": {
+      "item": "minecraft:iron_nugget"
+    },
+    "A": {
+      "item": "livida:ambar_vivo"
+    }
+  },
+  "result": {
+    "id": "livida:lampiao_de_ambar",
+    "count": 1
+  }
+}

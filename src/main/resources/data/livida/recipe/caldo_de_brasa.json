@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "item": "livida:fruto_rubro"
+    },
+    {
+      "item": "livida:ambar_vivo"
+    }
+  ],
+  "result": {
+    "id": "livida:caldo_de_brasa",
+    "count": 1
+  }
+}

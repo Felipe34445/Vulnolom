@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "id": "livida:tronco_livido",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.livida.mata.title"
+    },
+    "description": {
+      "translate": "advancements.livida.mata.description"
+    },
+    "frame": "goal",
+    "announce_to_chat": true,
+    "show_toast": true,
+    "hidden": false
+  },
+  "criteria": {
+    "feito": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "livida:mata_livida"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "feito"
+    ]
+  ],
+  "parent": "livida:semente"
+}

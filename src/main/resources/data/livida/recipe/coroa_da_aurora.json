@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "ALA",
+    "AKA"
+  ],
+  "key": {
+    "A": {
+      "item": "livida:ambar_vivo"
+    },
+    "L": {
+      "item": "livida:lasca_de_lembranca"
+    },
+    "K": {
+      "item": "livida:coracao_da_mae_raiz"
+    }
+  },
+  "result": {
+    "id": "livida:coroa_da_aurora",
+    "count": 1
+  }
+}
